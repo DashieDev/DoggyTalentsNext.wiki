@@ -27,6 +27,7 @@ All of the crafting recipes for these are shapeless.
 
 **Radar**
 
+# Customizations
 **Cape**
 
 **Wool Collar**
