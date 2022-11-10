@@ -10,7 +10,7 @@ You then select the vanilla wolf/dog you want to train and feed him a **Training
 ![from_vanilla_to_trained](https://github.com/DashieDev/DoggyTalentsNext/blob/b99ac10b0b0b869dfee7b5e09fca86503a5d1962/images/WikiSections/GettingStarted/from_vanilla_to_trained.png)
 
 ## Initial Summoning
-If you have '''enable_starting_items''' set to **true ** on your server configuration file. You can use the **Doggy Charm** ![doggy_charm_icon](https://github.com/DashieDev/DoggyTalentsNext/blob/b99ac10b0b0b869dfee7b5e09fca86503a5d1962/images/Icons/doggy_charm.png) which is automatically presented in your inventory when you first join that world.
+If you have ```enable_starting_items``` set to **true** on your server configuration file. You can use the **Doggy Charm** ![doggy_charm_icon](https://github.com/DashieDev/DoggyTalentsNext/blob/b99ac10b0b0b869dfee7b5e09fca86503a5d1962/images/Icons/doggy_charm.png) which is automatically presented in your inventory when you first join that world.
 # Accessing The Dog's Menu
 To begin interacting with your dog, a **Vanilla Stick** can be used to access the dog's Menu. Right-click the Dog anytime with the item in either hand and the GUI will open. From there you can start training your dog, naming him, adjusting your dog mode, etc. More information can be found in <Dog Menu>.
 
