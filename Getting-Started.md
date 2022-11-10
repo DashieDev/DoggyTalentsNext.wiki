@@ -1,7 +1,7 @@
 Guide on how to start with the mod.
 # Your First Trained Dog
 Before anything, you must obtain a Trained Dog first.  
-There are currently two ways that you can achieve this
+There are currently two ways to achieve this
 ## From Vanilla Wolves/Dogs to Trained Dog
 This is the standard way to get your Trained Dog. As the title says, a tamed wolf/dog is required. You can obtain them as usual in the game by feeding wild wolf bones until his texture changes and heart particles appear.
 
