@@ -60,7 +60,10 @@ All of the crafting recipes for these are shapeless. Except for the **Normal** v
 
 ![crafting_cape](https://github.com/DashieDev/DoggyTalentsNext/blob/2ab18313f58d1227ed4ba44b4c0555b4eede5579/images/Crafting/cape.png)
 
+The iten then can be dyed by combining it with a supported ***Dye***.
+
 **Wool Collar**
 
 ![crafting_wool_collar](https://github.com/DashieDev/DoggyTalentsNext/blob/2ab18313f58d1227ed4ba44b4c0555b4eede5579/images/Crafting/wool_collar.png)
 
+The iten then can be dyed by combining it with a supported ***Dye***.
