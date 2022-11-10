@@ -15,7 +15,7 @@ Wool Blocks, Wooden Planks can be replaced with any supported variants to produc
 ![crafting_dog_bath](https://github.com/DashieDev/DoggyTalentsNext/blob/2ab18313f58d1227ed4ba44b4c0555b4eede5579/images/Crafting/dog_bath_out.png)
 
 # Training Treats
-All of the crafting recipes for these are shapeless.
+All of the crafting recipes for these are shapeless. Except for the **Normal** variant.
 
 **Normal**
 
