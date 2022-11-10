@@ -3,7 +3,7 @@ Guide on how to start with the mod.
 Before anything, you must obtain a Trained Dog first.  
 There are currently two ways to achieve this
 ## From Vanilla Wolves/Dogs to Trained Dogs
-This is the standard way to get your Trained Dog. As the title says, **a vanilla tamed wolf/dog** is required. You can obtain them as usual in the game by feeding a wolf in the wild bones until his texture changes and heart particles appear.
+This is the standard way to get your Trained Dog. As the title says, a **vanilla tamed wolf/dog** is required. You can obtain them as usual in the game by feeding a wolf in the wild bones until his texture changes and heart particles appear.
 
 You then select the vanilla wolf/dog you want to train and feed him a **Training Treat** ![treat_normal](https://github.com/DashieDev/DoggyTalentsNext/blob/ba8802b79f45f765913b0423717aa69ce167bdce/images/Icons/Treats/training_treat.PNG), which can be crafted according to the **Normal** variant of [Training Treat Crafting Recipes](https://github.com/DashieDev/DoggyTalentsNext/wiki/Crafting-Recipes#training-treats). He now turns into a **Doggy Talents Dog**.
 
