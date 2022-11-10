@@ -4,7 +4,7 @@ These are all of the recipes currently in the mod.
 
 ![crafting_dog_bed](https://github.com/DashieDev/DoggyTalentsNext/blob/2ab18313f58d1227ed4ba44b4c0555b4eede5579/images/Crafting/dog_bed_var.gif)
 
-Wool Blocks, Wooden Plankscan be replaced with any supported variants to produce custom themed Dog Beds.
+Wool Blocks, Wooden Planks can be replaced with any supported variants to produce custom themed Dog Beds.
 
 **Food Bowl**
 
