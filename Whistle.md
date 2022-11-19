@@ -1,6 +1,7 @@
 Use this item to give your dog commands that he can listen to. Different commands are expressed via several modes, To start using, ```Shift+Click``` with the item in the main hand and a GUI will open. 
 ## Whislte GUI
 Via this GUI, you can start choosing the command to give to the dog. Right after opening, you will be presented with the list of modes available now. Use **arrow keys** to select the mode you want, you can also type to search for the mode and finally ```Enter``` to set the mode. Additionally, you can use the corresponding **Number keys** for each mode (shown before the mode in Orange) to quickly select it. 
+![Whistle GUI](https://github.com/DashieDev/DoggyTalentsNext/blob/e9c5848a677ab606df3313d5c4eceafe3e2d6b01/images/WikiSections/Whistle/whistle_gui.png)
 ## Whistle Modes
 Here are the currently available modes
 ***Note*** : 
@@ -20,6 +21,7 @@ Here are the currently available modes
 **Heel By Name** : Use this mode to command certain dogs to come to you, even when they are sitting. Upon usage, a GUI will be presented.
 ### Heel By Name GUI
 This is where you are going to select the dog you want to heal, this screen list all of the dogs nearby by their name. Use the **arrow keys** to select the dog you want to heel, you can also type to search and finally ```Enter``` to complete the command. In default, the dog will stand up upon heel success but you can force the dog to sit by ```Shift+Enter``` when completing the command (you will see the highlight color turns to Orange).
+![Heel By Name GUI](https://github.com/DashieDev/DoggyTalentsNext/blob/e9c5848a677ab606df3313d5c4eceafe3e2d6b01/images/WikiSections/Whistle/heel_by_name_gui.png)
 ### Talent-Specific Modes
 These are modes that only can be used with corresponding talents. 
 
