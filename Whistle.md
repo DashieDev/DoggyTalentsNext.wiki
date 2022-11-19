@@ -4,6 +4,7 @@ Via this GUI, you can start choosing the command to give to the dog. Right after
 ![Whistle GUI](https://github.com/DashieDev/DoggyTalentsNext/blob/e9c5848a677ab606df3313d5c4eceafe3e2d6b01/images/WikiSections/Whistle/whistle_gui.png)
 ## Whistle Modes
 Here are the currently available modes
+
 ***Note*** : 
 + All dogs for this whistle to work on should be owned by the user and be in the radius.
 + Currently the default radius of the whistle resides in an ```100*50*100``` area.
