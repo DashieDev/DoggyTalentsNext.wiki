@@ -1,6 +1,6 @@
 Use this item to give your dog commands that he can listen to. Different commands are expressed via several modes, To start using, ```Shift+Right Click``` with the item in the main hand and a GUI will open. 
 ## Whislte GUI
-Via this GUI, you can start choosing the command to give to the dog. Right after opening, you will be presented with the list of modes available now. Use **arrow keys** to select the mode you want, you can also type to search for the mode and finally ```Enter``` to set the mode. Additionally, you can use the corresponding **Number keys** for each mode (shown before the mode in Orange) to quickly select it. The Whistle will then remain in the mode and you can ```Right CLick```
+Via this GUI, you can start choosing the command to give to the dog. Right after opening, you will be presented with the list of modes available now. Use **arrow keys** to select the mode you want, you can also type to search for the mode and finally ```Enter``` to set the mode. Additionally, you can use the corresponding **Number keys** for each mode (shown before the mode in Orange) to quickly select it. The Whistle will then remain in the mode and you can ```Right CLick``` the whistle again anytime to give the command again.
 ![Whistle GUI](https://github.com/DashieDev/DoggyTalentsNext/blob/e9c5848a677ab606df3313d5c4eceafe3e2d6b01/images/WikiSections/Whistle/whistle_gui.png)
 ## Whistle Modes
 Here are the currently available modes
