@@ -13,7 +13,7 @@ Here are the currently available modes
 
 **Heel** : Make all _standing_ dogs comes to you.
 
-**Stay** : Make all _standing_ dogs ```sit```
+**Stay** : Make all _standing_ dogs sit.
 
 **Ok?** : Same as **Stand**
 
