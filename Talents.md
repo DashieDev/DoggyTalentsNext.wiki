@@ -37,7 +37,7 @@ Detail on the benefits that each level gives the dog:
 ## Quick Healer
 
 ## Rescue Dog
-This talent, as the name suggests, allows your dog to become a Rescue Dogs whose job is to heal you and your buddies when in danger. When you, your dogs, or your vanilla wolves/dogs have their health drops below ```3 (Hearts)``` and there is a dog with this talent who witnessed that and is capable, she will rush towards the one who is in danger and upon arrived, heals them back a certain amount of health. Every heal action costs hunger and she is only capable if her hunger doesn't drop below ```10 (hunger unit)``` after that, otherwise, she will have a higher chance of starving to death. 
+This talent, as the name suggests, allows your dog to become a Rescue Dogs whose job is to heal you and your buddies when in danger. When you, your dogs, or your vanilla wolves/dogs have their health drops below ```3 (Hearts)``` and there is a dog with this talent who witnessed that and is capable, she will rush towards the one who is in danger and upon arrived, heals them back a certain amount of health. Every heal action costs hunger and she is only capable if her hunger doesn't drop below ```10 (hunger unit)``` after that, otherwise, she will have a higher chance of starving to death. Every heal action also have a cooldown between ```0 to 2 (seconds)```
 Details on the heal costs and heal amount with regard to the talent's level are below :
 + **For every level**, the heal amount will be ```1.5 * level + x (hearts)```.
 + **x** is a random bonus added to the heal amount and is determined as follows :  
