@@ -16,7 +16,7 @@ Let's say, your dog encounters the unimaginable, and his health hits 0, by defau
 # Incapacitated Mode
 This is, like **Docile** or **Aggressive**, another mode that the dog can be in. It is, however, unable to be accessed manually by changing the mode on the Menu GUI. 
 
-In this mode, the dog is immobilized. He won't be able to listen to any commands or respond to any interactions from anyone including his owner. His health stays at ```0.5 (hearts)``` and he will no longer decrease upon receiving any damage.
+In this mode, the dog is immobilized. He won't be able to listen to any commands or respond to any interactions from anyone including his owner. His health stays at ```0.5 (hearts)``` and will no longer decrease upon receiving any damage.
 
 His texture will also be changed (if graphic visuals are enabled). The textures signify the dog has been injured and is different based on how the dog "died", right now, the default texture signifies the dog bleeding and only changes when the dog is burned, or poisoned, which he will render with additional "charred" spots or green "poison stain" respectively.
 
