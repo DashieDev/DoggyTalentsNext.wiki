@@ -44,6 +44,6 @@ However, if you are in a heated fight and you need your dogs immediately, you ca
 
 The dogs' default bleeding texture when being incapacitated.
 
-The dog burnt texture when being "burned to incapacitated".
+The dog burnt texture when being "burned to incapacitate".
 
 When the dog enters this mode, the death messages will still be sent to the owner, but with additional clarification that he is **incapacitated** instead of dying
