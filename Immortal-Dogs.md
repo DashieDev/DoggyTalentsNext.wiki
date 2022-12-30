@@ -37,3 +37,13 @@ The process can, however, be sped up
 The dog is healed when the hunger reaches 64 or 0 when rendered, a burst of heart particles will be present on top of that.
 
 However, if you are in a heated fight and you need your dogs immediately, you can always give him a **totem of undying** and he, and all of the nearby dogs, will exit the mode instantly.
+
+# Images
+
+**Caution: Visual graphics for some people.**
+
+The dogs' default bleeding texture when being incapacitated.
+
+The dog burnt texture when being "burned to incapacitated".
+
+When the dog enters this mode, the death messages will still be sent to the owner, but with additional clarification that he is **incapacitated** instead of dying
