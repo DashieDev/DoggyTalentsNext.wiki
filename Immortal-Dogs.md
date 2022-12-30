@@ -11,14 +11,14 @@ This behavior is, however, disabled by default. To enable it for a specific worl
 If you are too sensitive to blood or injuries, you may consider disabling the rendering of the visuals involved, go to ```<game directory>/config```, there will be a file called ```doggytalents-client.toml``` and set ```render_incapacitated_overlay = false```.
 
 # Behavior
-Let's say, your dog encounters the unimaginable, and his health hits 0, by default, he will, as you know, die. For this behavior, the dog doesn't die, instead, he goes into another **mode** called Incapacitated.
+Let's say, your dog encounters the unimaginable, and his health hits 0, by default, he will, as you know, die. For this behavior, the dog doesn't die, instead, he goes into another **mode** called **Incapacitated**.
 
 # Incapacitated Mode
 This is, like **Docile** or **Aggressive**, another mode that the dog can be in. It is, however, unable to be accessed manually by changing the mode on the Menu GUI. 
 
-In this mode, the dog is immobilized. He won't be able to listen to any commands or respond to any interactions from anyone including his owner. His health stays at ```0.5 (hearts)``` and will no longer decrease upon receiving any damage.
+In this mode, the dog is **immobilized**. He won't be able to listen to any commands or respond to any interactions from anyone including his owner. His health stays at ```0.5 (hearts)``` and will no longer decrease upon receiving any damage.
 
-His texture will also be changed (if graphic visuals are enabled). The textures signify the dog has been injured and is different based on how the dog "died", right now, the default texture signifies the dog bleeding and only changes when the dog is burned, or poisoned, which he will render with additional "charred" spots or green "poison stain" respectively.
+His texture will also be changed (if graphic visuals are enabled). The textures signify the dog has been injured and is different based on how the dog "died", right now, the default texture signifies the dog bleeding and only changes when the dog is burned, or poisoned, which he will render with additional "charred" spots with smoke and ashes, or green "poison stain" respectively.
 
 Also upon entering the mode, his hunger will be set to ```0```, and will gradually regenerate to ```64```. When it hits 64, the dog leaves the mode, his health and hunger will be maxed out and he will be considered fully recovered and ready for another adventure. the hunger will, however, reset to 0 whenever the dog is damaged by any source while healing. The dog cannot consume any meat or food that normally regenerates hunger. 
 Additionally, the hunger will be rendered with a ```-64 offset``` so you will see the hunger will be set to ```-64``` when the dog enters the mode and gradually increase to ```0``` when the dog is about to leave the mode.
