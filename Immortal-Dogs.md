@@ -8,7 +8,7 @@ are adventuring somewhere far away? The good news is, Immortal Dogs - A huge fea
 This behavior is, however, disabled by default. To enable it for a specific world, navigate to that world's directory. There will be a folder called ```serverconfig``` with a file named ```doggytalents-server.toml```. Open the file and set ```immortal_dogs = true```.
 
 # Disabling the visuals
-If you are too sensitive to blood or injuries, you may consider disabling the rendering of the visuals involved, go to ```<game directory>/config```, there will be a file called ```doggytalents-client.toml``` and set ```render_incapacitated_overlay = true```.
+If you are too sensitive to blood or injuries, you may consider disabling the rendering of the visuals involved, go to ```<game directory>/config```, there will be a file called ```doggytalents-client.toml``` and set ```render_incapacitated_overlay = false```.
 
 # Behavior
 Let's say, your dog encounters the unimaginable, and his health hits 0, by default, he will, as you know, die. For this behavior, the dog doesn't die, instead, he goes into another **mode** called Incapacitated.
