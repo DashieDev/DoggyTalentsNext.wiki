@@ -16,14 +16,14 @@ Let's say, your dog encounters the unimaginable, and his health hits 0, by defau
 Notice: However if the dog's health hits 0 because of void damage then the dog will still die. He still can be revived using his linked bed or commands.
 
 # Incapacitated Mode
-This is, like **Docile** or **Aggressive**, another mode that the dog can be in. It is, however, unable to be accessed manually by changing the mode on the Menu GUI. 
+This is, like **Docile** or **Aggressive**, another mode that the dog can be in. It is, however, neither manually accessible nor switchable by changing the mode on the Menu GUI.
 
 In this mode, the dog is **immobilized**. He won't be able to listen to any commands or respond to any interactions from anyone including his owner. His health stays at ```0.5 (hearts)``` and will no longer decrease upon receiving any damage.
 
 His texture will also be changed (if graphic visuals are enabled). The textures signify the dog has been injured and is different based on how the dog "died", right now, the default texture signifies the dog bleeding and only changes when the dog is burned, or poisoned, which he will render with additional "charred" spots with smoke and ashes, or green "poison stain" respectively.
 
 Also upon entering the mode, his hunger will be set to ```0```, and will gradually regenerate to ```64```. When it hits 64, the dog leaves the mode, his health and hunger will be maxed out and he will be considered fully recovered and ready for another adventure. the hunger will, however, reset to 0 whenever the dog is damaged by any source while healing. The dog cannot consume any meat or food that normally regenerates hunger. 
-Additionally, the hunger will be rendered with a ```-64 offset``` so you will see the hunger will be set to ```-64``` when the dog enters the mode and gradually increase to ```0``` when the dog is about to leave the mode.
+Additionally, the hunger will be rendered with a ```-64 offset``` so you will see the hunger will be set to ```-64``` when the dog enters the mode and gradually increase to ```0``` when the dog gets closer to leaving the mode.
 
 # Bringing Your Best Friend Back to Action
 For your dog to be fully recovered, his hunger has to reach 64 or 0 when rendered. It will, however, auto-regenerate little by little. This process, however, will be extremely lengthy in time, which it should be, your dog just got burned to a crisp or something else similar, he should have some rest.
