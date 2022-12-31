@@ -53,4 +53,10 @@ Default bleeding texture when incapacitated.
 
 The burnt texture when being "burned to incapacitate".
 
-When the dog enters this mode, the death messages will still be sent to the owner, but with additional clarification that he is **incapacitated** instead of dying
+When the dog enters this mode, the death messages will still be sent to the owner, but with additional clarification that he is **incapacitated** instead of dying.
+
+The dog's healing proccess.
+
+The dog exiting the mode.
+
+Totem Of Undying usage.
