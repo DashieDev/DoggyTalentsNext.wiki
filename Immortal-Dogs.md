@@ -36,6 +36,8 @@ The process can, however, be sped up
 
 + The dog's healing speed will be maxed if all of the preceding condition is applied.
 
+You can also pick the dog up using a **vanilla bone** and carry him to safe area (with or without Bed Finder).
+
 The dog is healed when the hunger reaches 64 or 0 when rendered, a burst of heart particles will be present on top of that. Also, you will see the injured texture gradually fades away as the dog becomes closer to being fully recovered.
 
 However, if you are in a heated fight and you need your dogs immediately, you can always give him a **totem of undying** and he, and all of the nearby dogs, will exit the mode instantly.
