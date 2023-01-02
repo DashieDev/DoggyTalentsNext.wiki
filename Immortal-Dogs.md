@@ -13,7 +13,7 @@ If you are too sensitive to blood or injuries, you may consider disabling the re
 # Behavior
 Let's say, your dog encounters the unimaginable, and his health hits 0, by default, he will, as you know, die. For this behavior, the dog doesn't die, instead, he goes into another **mode** called **Incapacitated**.
 
-Notice: However if the dog's health hits 0 because of void damage then the dog will still die. He still can be revived using his linked bed or commands.
+**Notice: However if the dog's health hits 0 because of void damage then the dog will still die. He still can be revived using his linked bed or commands.**
 
 # Incapacitated Mode
 This is, like **Docile** or **Aggressive**, another mode that the dog can be in. It is, however, neither manually accessible nor switchable by changing the mode on the Menu GUI.
