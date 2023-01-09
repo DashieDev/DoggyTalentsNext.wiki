@@ -30,7 +30,7 @@ For your dog to be fully recovered, his hunger has to reach 64 or 0 when rendere
 
 The process can, however, be sped up
 
-+ When the dog, who is in the mode, stays on a **dog bed**, he will lie down, and his healing speed will be increased. It will, additionally, be further increased if the owner is less than ```10 (blocks)``` nearby, and heart particles will start to appear in addition to that.
++ When the dog, who is in the mode, stays on a **dog bed** (**Notice: it can be any bed, which includes the unclaimed and the one he does not own**), he will lie down, and his healing speed will be increased. It will, additionally, be further increased if the owner is less than ```10 (blocks)``` nearby, and heart particles will start to appear in addition to that.
 
 + A cake can be fed to him to also further increase the healing speed.
 
