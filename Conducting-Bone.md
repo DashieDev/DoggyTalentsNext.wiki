@@ -1,7 +1,7 @@
 Ever feel like being a conductor about to conduct an orchestra for a Piano Concerto when you are teaming up with your dogs? But wait, where is the doggy orchestra? Yikes, you left them at home. No worries, a conductor needs a Baton! Behold the **Conducting Bone**! With its universal power, you can conduct any dog to teleport to you from **ANYWHERE** in the world, and when you no longer need them, you can conduct them to go back to their beds from **ANYWHERE** in the world so that they can have a nice rest! 
 
 # Obtaining
-You can obtain it via the Crafting Recipe here. Although it will be expensive due to the high power the item has.
+You can obtain it via the Crafting Recipe [here](https://github.com/DashieDev/DoggyTalentsNext/wiki/Crafting-Recipes). Although it will be expensive due to the high power the item has.
 
 # Additional Property
 This item is fireproof.
