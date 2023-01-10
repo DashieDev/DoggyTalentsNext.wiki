@@ -55,6 +55,10 @@ All of the crafting recipes for these are shapeless. Except for the **Normal** v
 
 ![crafting_radar](https://github.com/DashieDev/DoggyTalentsNext/blob/2ab18313f58d1227ed4ba44b4c0555b4eede5579/images/Crafting/radar.png)
 
+### Conducting Bone
+
+![conducting_bone_crafting](https://github.com/DashieDev/DoggyTalentsNext/blob/1.19.2-master$wiki/images/Crafting/conducting_bone.png?raw=true)
+
 # Customizations
 ### Cape
 
