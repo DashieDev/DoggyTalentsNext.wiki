@@ -14,7 +14,7 @@ If you have ```enable_starting_items``` set to **true** on your server configura
 # Accessing The Dog's Menu
 To begin interacting with your dog, a **Vanilla Stick** can be used to access the dog's Menu. Right-click the Dog anytime with the item in either hand and the GUI will open. From there you can start training your dog, naming him, adjusting your dog mode, etc. More information can be found in <Dog Menu>.
 
-![accessing_dog_menu](https://github.com/DashieDev/DoggyTalentsNext/blob/b99ac10b0b0b869dfee7b5e09fca86503a5d1962/images/WikiSections/GettingStarted/accessing_dog_menu.png)
+![accessing_dog_menu](https://github.com/DashieDev/DoggyTalentsNext/blob/0fce69c96d1001640f3f13d7e315a3a30a5441c4/images/WikiSections/GettingStarted/accessing_dog_menu.png)
 
 
 
