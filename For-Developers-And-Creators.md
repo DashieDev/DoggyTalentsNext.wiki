@@ -1,4 +1,4 @@
-![dt_dev_design](https://drive.google.com/uc?export=view&id=1brpqAEboWJH88eDAPaUtyhwtNt_rD4GP)
+![dt_dev_design](https://github.com/DashieDev/DoggyTalentsNext/blob/1.19.2-master$wiki/images/dt_p_d.png?raw=true)
 
 This is where you can find all of the necessary documentation to be assisted in building upon or extending Doggy Talents Next, either through contributions directly to the base source code, assets, or external means like resource packs.
 
