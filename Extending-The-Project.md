@@ -1,7 +1,7 @@
 This is where you can find documentation to get to know the system and make your extensions compatible with it.
 
 # Resource Packs
-This is arguably the most preferred way of extending the mods asset without modifying its code. You can use this to add various things to further customize the game. By using resource packs, you have the ability to encapsulate your work and dynamically add it to the game without even restarting Minecraft! You can even share your work if you want.
+This is arguably the most preferred way of extending the mods asset without modifying its code. You can use this to add various things to further customize the mod. By using resource packs, you have the ability to encapsulate your work and dynamically add it to the game without even restarting Minecraft! You can even share your work if you want.
 
 Most of the dog texture assets will be contained in the entity texture directory of the dog, which is
 
