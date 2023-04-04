@@ -1,3 +1,4 @@
+![dt_dev_design](https://drive.google.com/uc?export=view&id=1j_03j10Z9j05fhFkMCz-vuJwc_nIIKET)
 This is where you can find all of the necessary documentation to be assisted in building upon or extending Doggy Talents Next, either through contributions directly to the base source code, assets, or external means like resource packs.
 
 
