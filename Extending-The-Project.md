@@ -8,6 +8,10 @@ Most of the dog texture assets will be contained in the entity texture directory
 ```/assets/doggytalents/textures/entity/dog/```
 ## Adding Skins through Resource Packs
 Doggy Talents by itself, provides a selection of skins that players can choose out of the box. But creators can always add more, as much as they want due to the fact that there is no defined limit in the mod. 
+
+A popular example that you can refer to is the [Doggy Talent - Dog TP](https://www.curseforge.com/minecraft/texture-packs/doggy-talent-dog-tp)
+[SilverstarShiro](https://www.curseforge.com/members/silverstarshiro)!
+
 + Under the dog texture directory, create another subdirectory called ```custom```.
 + From there, you can begin adding your texture files which are modeled after the vanilla wolf default model. The texture resolution must be exactly a multiple of 64x32.
 + Additionally, Doggy Talents also supports 3 different variants of the ear and tails while which variant of the tail or ear is being rendered is solely dependent on the texture file where each variant corresponds to a fixed UV coordinates and will be rendered if the pixel values in that coordinates are occupied. The exact coordinates and dimensions for each of the variants are following 
