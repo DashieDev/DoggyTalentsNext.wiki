@@ -20,7 +20,7 @@ This is, like **Docile** or **Aggressive**, another mode that the dog can be in.
 
 In this mode, the dog is **immobilized**. He won't be able to listen to any commands or respond to any interactions from anyone including his owner. His health stays at ```0.5 (hearts)``` and will no longer decrease upon receiving any damage.
 
-His texture will also be changed (if graphic visuals are enabled). The textures signify the dog has been injured and is different based on how the dog "died", right now, the default texture signifies the dog bleeding and only changes when the dog is burned, or poisoned, which he will render with additional "charred" spots with smoke and ashes, or green "poison stain" respectively.
+His texture will also be changed (if graphic visuals are enabled). The textures signify the dog has been injured and is different based on how the dog "died", right now, the default texture signifies the dog is bleeding and only changes when the dog is burned, or poisoned, which he will render with additional "charred" spots with smoke and ashes, or green "poison stain" respectively.
 
 Also upon entering the mode, his hunger will be set to ```0```, and will gradually regenerate to ```64```. When it hits 64, the dog leaves the mode, his health and hunger will be maxed out and he will be considered fully recovered and ready for another adventure. the hunger will, however, reset to 0 whenever the dog is damaged by any source while healing. The dog cannot consume any meat or food that normally regenerates hunger. 
 Additionally, the hunger will be rendered with a ```-64 offset``` so you will see the hunger will be set to ```-64``` when the dog enters the mode and gradually increase to ```0``` when the dog gets closer to leaving the mode.
@@ -34,9 +34,9 @@ The process can, however, be sped up
 
 + A cake can be fed to him to also further increase the healing speed.
 
-+ The dog's healing speed will be maxed if all of the preceding condition is applied.
++ **Bandages** can be applied onto the dog to speed up the healing process, if enough bandages are applied, the dog can begin to walk. Note that every damage the dog takes will still cause the hunger to reset and additionally cause all of the bandages to drop. the dog still won't be able to do anything up to this point besides following you, and additionally, go to any nearby _vacant_ bed _(bed with no dogs on it)_ if there is any nearby and stay there to rest.
 
-You can also pick the dog up using a **vanilla bone** and carry him to safe area (with or without Bed Finder).
+You can also pick the dog up using a **vanilla bone** and carry him to a safe area (with or without Bed Finder).
 
 The dog is healed when the hunger reaches 64 or 0 when rendered, a burst of heart particles will be present on top of that. Also, you will see the injured texture gradually fades away as the dog becomes closer to being fully recovered.
 
