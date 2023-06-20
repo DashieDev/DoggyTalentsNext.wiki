@@ -5,7 +5,7 @@ are adventuring somewhere far away? The good news is, Immortal Dogs - A huge fea
 **This behavior, like it used to be, contains visuals that are potentially too graphic for some people. This page will also highlight those. Read and proceed with caution.**
 
 # Enabling the feature
-This behavior is, however, disabled by default. To enable it for a specific world, navigate to that world's directory. There will be a folder called ```serverconfig``` with a file named ```doggytalents-server.toml```. Open the file and set ```immortal_dogs = true```.
+This behavior is enabled by default. To disable it for a specific world, navigate to that world's directory. There will be a folder called ```serverconfig``` with a file named ```doggytalents-server.toml```. Open the file and set ```immortal_dogs = false```.
 
 # Disabling the visuals
 If you are too sensitive to blood or injuries, you may consider disabling the rendering of the visuals involved, go to ```<game directory>/config```, there will be a file called ```doggytalents-client.toml``` and set ```render_incapacitated_overlay = false```.
