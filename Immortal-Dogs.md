@@ -48,9 +48,11 @@ However, if you are in a heated fight and you need your dogs immediately, you ca
 
 
 ![dt_incap_1](https://drive.google.com/uc?id=1Z7G0u7ZnRX94LTzHkpw0XkvPowg0J4mp)
+
 The dog entering the mode
 
 ![dt_incap_2](https://drive.google.com/uc?id=1NGWt178hXWiWrYkXHOohqDisr2fxUPcB)
+
 Default bleeding texture when incapacitated.
 
 The burnt texture when being "burned to incapacitate".
