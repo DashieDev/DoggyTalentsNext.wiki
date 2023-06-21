@@ -48,6 +48,7 @@ However, if you are in a heated fight and you need your dogs immediately, you ca
 
 
 The dog entering the mode
+![dt_incap_1](https://lh3.googleusercontent.com/drive-viewer/AFGJ81qo68EgwzALgQYssAFPE5euHsoGeRitF3ZscMm3joo40oBikvWgSpV9gqdx0uQ-r6unEEdEls6-AKCqnSajsef-If_4Vw=w1116-h712)
 
 Default bleeding texture when incapacitated.
 
