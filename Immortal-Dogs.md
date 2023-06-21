@@ -34,7 +34,7 @@ The process can, however, be sped up
 
 + A cake can be fed to him to also further increase the healing speed.
 
-+ **Bandages** can be applied onto the dog to speed up the healing process, if enough bandages are applied, the dog can begin to walk. Note that every damage the dog takes will still cause the hunger to reset and additionally cause all of the bandages to drop. the dog still won't be able to do anything up to this point besides following you, and additionally, go to any nearby _vacant_ bed _(bed with no dogs on it)_ if there is any nearby and stay there to rest.
++ **Bandages** can be applied onto the dog to speed up the healing process, if enough bandages are applied, the dog can begin to walk. Note that every damage the dog takes will still cause the hunger to reset and additionally cause all of the bandages to drop. the dog still won't be able to do anything up to this point besides following you, and additionally, go to any nearby _vacant_ bed _(bed with no dogs on it)_ if there is any nearby and stay there to rest. Also do note that dogs cannot teleport in this mode.
 
 You can also pick the dog up using a **vanilla bone** and carry him to a safe area (with or without Bed Finder).
 
