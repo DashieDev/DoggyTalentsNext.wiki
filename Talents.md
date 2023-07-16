@@ -1,6 +1,7 @@
 The list and documentation of all of the talents currently present in the mod. Upcoming talents may also be here.
 ## Black Pelt
 ![BlackPelt](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/0f6a84a2-7a30-46aa-b186-2370d6938a86)
+
 This talent will help your dog deals more damage to targets. Each level adds a certain amount of attack damage and bonus damage for critical attacks to the dog, it also gives the dog chances to deal critical attacks.
 
 Detail on the benefits that each level gives the dog:
