@@ -166,4 +166,11 @@ The duration of the stun effects and damage per roar will increase and the coold
 
 Mastering this skill will set the cooldown time to 40 ticks (2 seconds), and the effect duration will be set to 70 ticks (3.5 seconds).
 
+## Doggy Torch (upcoming balance fix)
+Allows your dog put a torch when the light level is down, at the cost of one torch of his inventory. To give it torches you can drop some 
+nearby and it will pick it up. At level 5 he doesn't need torches in his inventory anymore.
 
+## Doggy Armor
+![doggyarmor](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/347a8284-d952-4ae7-8919-71702dc17cec)
+
+Allows your dog to wear armor. To begin, right-click a dog with this talent with any armor items in hand and a GUI will show up letting you put any armor on dogs. On level 3, it automatically collects XP to repair armors that have the Mending Enchantment.
