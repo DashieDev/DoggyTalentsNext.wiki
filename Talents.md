@@ -1,4 +1,4 @@
-The list and documentation of all of the talents currently present in the mod. Upcoming talents may also be here.
+### The list and documentation of all of the talents currently present in the mod. Upcoming talents may also be here.
 ## Black Pelt
 This talent will help your dog deals more damage to targets. Each level adds an amount of attack damage and bonus damage for critical attacks to the dog, it also gives the dog chances to deal critical attacks.
 
