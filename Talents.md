@@ -1,4 +1,7 @@
-### The list and documentation of all of the talents currently present in the mod. Upcoming talents may also be here.
+# **Talents**
+The list and documentation of all of the talents currently present in the mod. 
+
+Upcoming talents may also be here... Stay tuned for more crazy tricks that your pups can do!!!
 ## Black Pelt
 This talent will help your dog deals more damage to targets. Each level adds an amount of attack damage and bonus damage for critical attacks to the dog, it also gives the dog chances to deal critical attacks.
 
@@ -49,7 +52,7 @@ Allows you to ride your dog anywhere at speed. Every level allows your dog to ju
 
 To get on your dog have an empty hand and jump and right-click on the dog to ride.
 ____________________________________________________________________________________________________________________________________
-## Pack Puppy
+## Pack Puppy *(visual update soon)*
 
 Each level gives your dog 3 inventory slots in its, PackPuppy GUI. 
 To open the GUI right click on your while sneaking. 
