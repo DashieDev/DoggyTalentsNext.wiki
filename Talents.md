@@ -33,7 +33,6 @@ Every level grants a 10%% chance to make anything your dog kills drop its loot t
 Mastering grants an extra 10% (at 60% max).
 ____________________________________________________________________________________________________________________________________
 ## Hell Hound
-
 Allows your dog set things on fire while attacking. The higher the level, the longer the fire lasts. 
 
 ![Hellhound](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/9acc15be-d2ce-40c4-a589-67ed26cdc5fc)
@@ -80,7 +79,7 @@ A dog with this skill can sniff out nearby creepers and will snarl to warn you. 
 
 Mastering this skill will make your dog capable of attacking creepers Your dog will reset the creeper's detonation timer with each attack.
 ____________________________________________________________________________________________________________________________________
-## Doggy Dash /*need visual*/
+## Doggy Dash *(visual update soon)*
 
 Increases your dog's movement speed while chasing a target and while it is being ridden (with Wolf Mount talent). Every level grants a 12%% increase, and mastering it grants an additional 15%% increase.
 ____________________________________________________________________________________________________________________________________
@@ -139,8 +138,29 @@ The duration of the stun effects and damage per roar will increase and the coold
 
 Mastering this skill will set the cooldown time to 40 ticks (2 seconds), and the effect duration will be set to 70 ticks (3.5 seconds).
 ____________________________________________________________________________________________________________________________________
+## Puppy Eyes
+This skill will cause your dog to warm the heart of any villager, prompting the villager to give you presents! 
+Higher levels increase the quality of the random gifts. This can only be done once every two Minecraft days. 
+
+![puppyeyes](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/5667812f-bdd1-47dd-a028-f661fb1ea53b)
+
+Mastering the skill allows you to do this once every Minecraft day.
 ____________________________________________________________________________________________________________________________________
+## Swimmer Dog
+Allows you to ride your dog under the water and help it breathes longer underwater. 
+
+![swimmerdog](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a25dc228-daf4-421d-a23d-f75256e93d2c)
+
+Mastering allows the rider to see easily underwater.
 ____________________________________________________________________________________________________________________________________
+## ~~Doggy Torch *(upcoming balance fix)*~~
+Allows your dog put a torch when the light level is down, at the cost of one torch of his inventory. To give it torches you can drop some 
+nearby and it will pick it up. At level 5 he doesn't need torches in his inventory anymore.
+____________________________________________________________________________________________________________________________________
+## Doggy Armor
+![doggyarmor](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/347a8284-d952-4ae7-8919-71702dc17cec)
+
+Allows your dog to wear armor. To begin, right-click a dog with this talent with any armor items in hand and a GUI will show up letting you put any armor on dogs. On level 3, it automatically collects XP to repair armors that have the Mending Enchantment.
 ____________________________________________________________________________________________________________________________________
 ## Water Holder
 
@@ -156,42 +176,11 @@ The higher the level, the more water the dog can store, and so the burning time 
 You can either use a water bucket on the dog to refill or the dog will automatically absorb water when in contact with rain or water source. 
 
 You can check the amount of water left by using any bucket on the dog while holding shift.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Puppy Eyes
-This skill will cause your dog to warm the heart of any villager, prompting the villager to give you presents! 
-Higher levels increase the quality of the random gifts. This can only be done once every two Minecraft days. 
-
-![puppyeyes](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/5667812f-bdd1-47dd-a028-f661fb1ea53b)
-
-Mastering the skill allows you to do this once every Minecraft day.
-
-
-## Swimmer Dog
-Allows you to ride your dog under the water and help it breathes longer underwater. 
-
-![swimmerdog](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a25dc228-daf4-421d-a23d-f75256e93d2c)
-
-Mastering allows the rider to see easily underwater.
-
-## Doggy Torch (upcoming balance fix)
-Allows your dog put a torch when the light level is down, at the cost of one torch of his inventory. To give it torches you can drop some 
-nearby and it will pick it up. At level 5 he doesn't need torches in his inventory anymore.
-
-## Doggy Armor
-![doggyarmor](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/347a8284-d952-4ae7-8919-71702dc17cec)
-
-Allows your dog to wear armor. To begin, right-click a dog with this talent with any armor items in hand and a GUI will show up letting you put any armor on dogs. On level 3, it automatically collects XP to repair armors that have the Mending Enchantment.
+____________________________________________________________________________________________________________________________________
+## Doggy Tools **(NEW!!!)** *(visual update soon)*
+Allows your dog to utilize tools to lend you a paw! Tools can be added to the dog's toolbar which can be accessed by right-clicking your dog with any variants of the pickaxe. The higher the level, the bigger the toolbar's capacity. For example, with a hoe inside the toolbar, they will help their owner farm/harvest crops. When attacking, dogs with any weapon in their toolbar will find the nearest weapon from the left and equip it.
+____________________________________________________________________________________________________________________________________
+## Shock Absorber **(NEW!!!)** *(visual update soon)*
+Increase your dog's knockback resistance.
+Mastering this grants the dog immunity to knockback.
+____________________________________________________________________________________________________________________________________
