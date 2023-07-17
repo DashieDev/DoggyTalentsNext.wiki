@@ -72,8 +72,7 @@ All of the crafting recipes for these are shapeless. Except for the **Normal** v
 ![crafting-grid](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f501db5c-73e0-4ab7-92b3-a2af14f52b75)
 
 ### Cape
-
-![crafting_cape](https://github.com/DashieDev/DoggyTalentsNext/blob/2ab18313f58d1227ed4ba44b4c0555b4eede5579/images/Crafting/cape.png)
+![cape](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1f9a244a-f051-4d69-aa31-2653261b2943)
 
 ### Wool Collar
 ![crafting_wool_collar](https://github.com/DashieDev/DoggyTalentsNext/blob/2ab18313f58d1227ed4ba44b4c0555b4eede5579/images/Crafting/wool_collar.png)
