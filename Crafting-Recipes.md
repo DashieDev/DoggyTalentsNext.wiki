@@ -115,3 +115,4 @@ All of the crafting recipes for these are shapeless. Except for the **Normal** v
 ![spotted_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1215ade9-d124-4754-a9c6-8059fe013806)
 
 ### Sunglasses
+![sunglasses](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/0893e5cb-c974-442e-aeb0-da93b5d4673c)
