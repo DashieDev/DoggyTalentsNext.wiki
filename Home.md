@@ -12,12 +12,15 @@ There are currently two ways to achieve this:
 This is the standard way to get your **Trained Dog**. A **vanilla-tamed wolf** is required. 
 
 1. You can obtain them as usual in the game by feeding a wolf in the wild bones until his texture changes and heart particles appear.
-2. Select the vanilla wolf/dog you want to train and feed him a **Training Treat** ![treat_normal], which can be crafted according to the 
+
+
+2. Select the vanilla wolf/dog you want to train and feed him a **Training Treat**, which can be crafted according to the 
 ![training_treat](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/20fc309d-0e1e-4b43-834e-f2f0dd5bd270)
 **Normal** variant of [Training Treat Crafting Recipes](https://github.com/DashieDev/DoggyTalentsNext/wiki/Crafting-Recipes#training-treats). 
-2. He now turns into a **Trained Dog**.
 
-![from_vanilla_to_trained](https://github.com/DashieDev/DoggyTalentsNext/blob/b99ac10b0b0b869dfee7b5e09fca86503a5d1962/images/WikiSections/GettingStarted/from_vanilla_to_trained.png)
+3. He now turns into a **Trained Dog**.
+
+![training treat](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/91d3cf40-4fad-40a4-994e-1b7abc6f4952)
 
 ## Initial Summoning
 If you have ```enable_starting_items``` set to **true** on your server configuration file. You can use the **Doggy Charm**!
