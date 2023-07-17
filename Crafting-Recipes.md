@@ -51,9 +51,7 @@ All of the crafting recipes for these are shapeless. Except for the **Normal** v
 
 ![crafting_radio_collar](https://github.com/DashieDev/DoggyTalentsNext/blob/2ab18313f58d1227ed4ba44b4c0555b4eede5579/images/Crafting/radio_collar.png)
 
-### Radar
-
-![crafting_radar](https://github.com/DashieDev/DoggyTalentsNext/blob/2ab18313f58d1227ed4ba44b4c0555b4eede5579/images/Crafting/radar.png)
+### Radar _(visual + recipe update soon)_
 
 ### Conducting Bone
 
