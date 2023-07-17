@@ -38,7 +38,7 @@ Right-click the Dog anytime with the item in either hand and the GUI will open. 
 
 ![accessing_dog_menu](https://github.com/DashieDev/DoggyTalentsNext/blob/0fce69c96d1001640f3f13d7e315a3a30a5441c4/images/WikiSections/GettingStarted/accessing_dog_menu.png)
 
-## After you finish these steps. Here comes the fun part ;)...!
+_After you finish these steps. Here comes the fun part ;)...!_
 # Table of content:
 - [Crafting Recipes](https://github.com/DashieDev/DoggyTalentsNext/wiki/Crafting-Recipes)
 - [Items](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items)
