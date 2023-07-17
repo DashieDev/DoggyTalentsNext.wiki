@@ -115,3 +115,13 @@ All of the crafting recipes for these are shapeless. Except for the **Normal** v
 
 ### Sunglasses
 ![sunglasses](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/0893e5cb-c974-442e-aeb0-da93b5d4673c)
+
+### Shrinking Mallet (NEW!!!)
+*replace the Small Bone*
+
+![crafting-grid](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/b283eef8-44b3-4e57-9847-7f384f87597c)
+
+### Magnifying Glass (NEW!!!)
+*replace the Big Bone*
+
+![crafting-grid](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/3d6f3bd4-41e3-4227-9a32-ee18acba7f03)
