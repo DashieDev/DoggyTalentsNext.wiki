@@ -5,3 +5,14 @@ Here you can find documentation about the mod, which includes,
 crafting recipes, how certain behaviors work, how to care for your dogs, and more.
 
 # Table of content:
+
+[Crafting Recipes](https://github.com/DashieDev/DoggyTalentsNext/wiki/Crafting-Recipes)
+
+[Items](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items)
+
+[Blocks](https://github.com/DashieDev/DoggyTalentsNext/wiki/Blocks)
+
+[Talents](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents)
+
+[Behaviors](https://github.com/DashieDev/DoggyTalentsNext/wiki/Behaviors)
+[For Developers And Creators](https://github.com/DashieDev/DoggyTalentsNext/wiki/For-Developers-And-Creators)
