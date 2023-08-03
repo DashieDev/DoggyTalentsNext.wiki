@@ -31,7 +31,7 @@ In this mode, your dog will **follow you *closely***, and will **attack any mob 
 
 ### Tactical (T)
 In this mode, your dog will **follow you** but will not attack anything unless you use the [Whistle <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/6bd6b740-d5fb-421f-9d3d-28dab4a55efc">]() to attack the entity you **`Right click`** **with the item in hand.**
-### Incapacitated (I) (above MC 1.16)
+### Incapacitated (I) (Configurable)
 Check out [Immortal Dogs]() for more information.
 - The dog will enter this mode only when its health is 1/2 of a heart (1 HP) and its health will not reach 0, preventing the dog from dying.
 - In this mode, your dog will be covered in blood and it **will not attack nor will let you interact with it** (except sitting down). The dog will eventually exit this mode once its health reaches above 1 HP, however, it will not be at full health after exiting this mode. 
