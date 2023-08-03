@@ -46,3 +46,33 @@ _After you finish these steps. Here comes the fun part ;)...!_
 - [Talents](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents)
 - [Behaviors](https://github.com/DashieDev/DoggyTalentsNext/wiki/Behaviors)
 - [For Developers And Creators](https://github.com/DashieDev/DoggyTalentsNext/wiki/For-Developers-And-Creators)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+![2023-08-02_20 31 15](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/242fab6b-a4e0-4626-82e0-b04c8beea684)
+![2023-08-02_20 58 08](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/df96accf-9775-49f6-9747-bb0489c35a92)
+![2023-08-02_21 23 22](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f534dc7a-e669-4011-869c-4b5e50873e6c)
+![2023-08-02_21 49 25](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/47d58e2b-555d-4d1f-a4d8-93220ee66f8b)
+![2023-08-02_21 35 30](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/61e1c402-5e7c-4d68-acc1-74c68ca41cf0)
+![2023-08-02_21 49 25](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/b4724d1f-61b5-42ae-b4b6-b69dfe224208)
+![2023-08-02_22 18 42](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f71ea371-240c-4e48-a6cb-9f95edfea428)
+![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/622fbe6a-d55a-4eef-8036-dd8d369f58e6)
+
+![2023-08-02_22 35 29](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/0c25af43-7360-4a19-a9ee-ecebf73a4739)
+![2023-08-03_12 00 11](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e07c0ec8-fb10-4ee0-ae27-62993887f362)
+
+
+
