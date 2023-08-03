@@ -39,7 +39,7 @@ There are currently two ways to achieve this:
 
 ![Tame](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/339593fe-882b-4ed0-8482-d18797ec30d0)
 
-2. `Right click` the vanilla wolf/dog you want to train and feed him a [**Training Treat** ![training_treat](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/20fc309d-0e1e-4b43-834e-f2f0dd5bd270)]()
+2. `Right click` the vanilla wolf/dog you want to train and feed him a [**Training Treat** ![training_treat](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/20fc309d-0e1e-4b43-834e-f2f0dd5bd270)](https://github.com/DashieDev/DoggyTalentsNext/wiki/Training-Treat)
 
  
 
@@ -50,7 +50,7 @@ There are currently two ways to achieve this:
 ![Train](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/7530dfae-e123-48b0-8d76-f06f7c1dcb6f)
 
 ### Initial Summoning
-If you have ```enable_starting_items``` set to **true** on your server configuration file. You can use the **Doggy Charm**<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/fa03abc7-f17c-4d45-84c8-8fa208c532eb" width=20px height=20px>
+If you have ```enable_starting_items``` set to **true** on your server configuration file. You can use the [Doggy Charm<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/fa03abc7-f17c-4d45-84c8-8fa208c532eb" width=20px height=20px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Doggy-Charm)
 automatically presented in your inventory when you first join that world.
 ### Accessing The Dog's Menu
 To begin interacting with your dog, a **Stick** 
@@ -63,8 +63,8 @@ Right-click the Dog anytime with the item in either hand and the GUI will open. 
 
 
 ## Note
-- Trained Dogs are now become Immortal.
-- They can only be bred by Breeding Bones
-- They have nourishment points which means having food in your inventory is a must. You don't want your furry friend to starve.
+- Trained Dogs are now become [Immortal](https://github.com/DashieDev/DoggyTalentsNext/wiki/Immortal-Dogs).
+- They can only be bred by [Breeding Bones](https://github.com/DashieDev/DoggyTalentsNext/wiki/Breeding-Bone).
+- They have [nourishment points](https://github.com/DashieDev/DoggyTalentsNext/wiki/#Hunger) which means having food in your inventory is a must. You don't want your furry friend to starve.
 
 _After you finish these steps. Here comes the fun part ;)...!_
