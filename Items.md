@@ -19,10 +19,10 @@ Documentations for all of the items currently in the mod.
 - [Canine Tracker <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/d65f53d0-4f1b-4214-a8bd-088c473326eb" width=16px height=16px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Canine-Tracker)
 - [Breeding Bone ![breeding_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1048b988-bc09-4e61-a7be-ac6f9665d77c)](https://github.com/DashieDev/DoggyTalentsNext/wiki/Breeding-Bone)
 - [Doggy Charm <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/617c3823-9b62-4d78-b123-60929475127e" width=16px height=16px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Doggy-Charm)
-- [Radio Collar ![radio_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/34295f2f-a113-4495-aa83-87ff62c57224)(https://github.com/DashieDev/DoggyTalentsNext/wiki/Radio-Collar)
+- [Radio Collar ![radio_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/34295f2f-a113-4495-aa83-87ff62c57224)](https://github.com/DashieDev/DoggyTalentsNext/wiki/Radio-Collar)
 - [Treat Bag] Haven't documented
 - [Energizer Stick](https://github.com/DashieDev/DoggyTalentsNext/wiki/Energizer-Stick) ![energizer_stick](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a7946457-fcc8-4870-8f13-3a89b63b1a6b)
-- [Band-Aid](https://github.com/DashieDev/DoggyTalentsNext/wiki/Band-Aid) ![bandaid](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/85d98b20-5778-4ca2-bcd3-c89312fd0246)
+- [Band-Aid](https://github.com/DashieDev/DoggyTalentsNext/wiki/Band%E2%80%90Aid) ![bandaid](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/85d98b20-5778-4ca2-bcd3-c89312fd0246)
 - [Amnesia Bone](https://github.com/DashieDev/DoggyTalentsNext/wiki/Amnesia-Bone) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1dbf186e-7790-42ab-9823-3024021147ba" width=16px height=16px>
 - Snorkel (in-dev)
 ## Combat
@@ -44,7 +44,7 @@ Documentations for all of the items currently in the mod.
 - [Dog Sunglasses](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Sunglasses) ![sunglasses](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/d2b2a9be-76ce-4c7c-82cc-e6951fb5feef)
 - [Leather Jacket](https://github.com/DashieDev/DoggyTalentsNext/wiki/Leather-Jacket) ![leather_jacket](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/17512cf6-3100-4120-b67f-b32729b1c104)
 - [Guard Suit](https://github.com/DashieDev/DoggyTalentsNext/wiki/Guard-Suit) ![guard_suit](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/3c044d48-b310-47c9-b223-e48351670c7b)
-- [Conan Suit](https://github.com/DashieDev/DoggyTalentsNext/wiki/Conan Suit) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/08698f82-9bd5-4215-9128-e806e2535db0" width=16px height=16px>
+- [Conan Suit](https://github.com/DashieDev/DoggyTalentsNext/wiki/Conan-Suit) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/08698f82-9bd5-4215-9128-e806e2535db0" width=16px height=16px>
 - [Pianist Suit](https://github.com/DashieDev/DoggyTalentsNext/wiki/Pianist-Suit) ![pianist_suit](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/603735aa-2eb2-4c99-b805-91c3f0416bcd)
 - [Death Hood](https://github.com/DashieDev/DoggyTalentsNext/wiki/Death-Hood) ![death_hood](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/cfc44e8b-ea3f-4743-9ac2-711c346febf9)
 - [Smarty Glasses](https://github.com/DashieDev/DoggyTalentsNext/wiki/Smarty-Glasses) ![smarty_glasses_item](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/440f53be-31ae-43c6-b99c-6882178060c3)
@@ -56,10 +56,10 @@ Documentations for all of the items currently in the mod.
 - [Shrinking Mallet](https://github.com/DashieDev/DoggyTalentsNext/wiki/Shrinking-Mallet) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8e8e2cc5-a402-460c-b083-42f9a44a4bd8" width=16px height=16px>
 ## Creative exclusive
 - [Creative Collar](https://github.com/DashieDev/DoggyTalentsNext/wiki/Creative-Collar) ![creative_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/2df7a71b-0ece-45f5-9c60-f342521a745f)
-- [Creative Canine Tracker](https://github.com/DashieDev/DoggyTalentsNext/wiki/Creative-Canine-Collar) ![creativek9tracker](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f66a73a3-c952-4540-8fa3-997c6fba240b)
+- [Creative Canine Tracker](https://github.com/DashieDev/DoggyTalentsNext/wiki/Creative-Canine-Tracker) ![creativek9tracker](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f66a73a3-c952-4540-8fa3-997c6fba240b)
 
 ## Removed/Legacy items.
-- [Collar Shears](https://github.com/DashieDev/DoggyTalentsNext/wiki/Collar-Shears) ![collar_shears](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8fc76590-968b-4502-9939-85cc15b4cffb)
+- [Collar Shears](https://github.com/DashieDev/DoggyTalentsNext/wiki/Collar-Shear) ![collar_shears](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8fc76590-968b-4502-9939-85cc15b4cffb)
 - [Big Bone](https://github.com/DashieDev/DoggyTalentsNext/wiki/Big-Tiny-Bone) ![big_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/66799b22-4fe4-471f-b82a-347225394297)
 - [Tiny Bone](https://github.com/DashieDev/DoggyTalentsNext/wiki/Big-Tiny-Bone) ![tiny_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1d7ebeb7-535f-45e9-9f3e-164863fe3c94)
 - [Command Emblem](https://github.com/DashieDev/DoggyTalentsNext/wiki/Command-Emblem) ![command_emblem](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/c403b7db-a7ca-4734-91d2-769a690c6a0e)
