@@ -58,7 +58,7 @@ Documentations for all of the items currently in the mod.
 - [Creative Collar](https://github.com/DashieDev/DoggyTalentsNext/wiki/Creative-Collar) ![creative_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/2df7a71b-0ece-45f5-9c60-f342521a745f)
 - [Creative Canine Tracker](https://github.com/DashieDev/DoggyTalentsNext/wiki/Creative-Canine-Tracker) ![creativek9tracker](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f66a73a3-c952-4540-8fa3-997c6fba240b)
 
-## Removed/Legacy Items
+## Removed/Legacy
 - [Collar Shears](https://github.com/DashieDev/DoggyTalentsNext/wiki/Collar-Shear) ![collar_shears](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8fc76590-968b-4502-9939-85cc15b4cffb)
 - [Big Bone](https://github.com/DashieDev/DoggyTalentsNext/wiki/Big-Tiny-Bone) ![big_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/66799b22-4fe4-471f-b82a-347225394297)
 - [Tiny Bone](https://github.com/DashieDev/DoggyTalentsNext/wiki/Big-Tiny-Bone) ![tiny_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1d7ebeb7-535f-45e9-9f3e-164863fe3c94)
