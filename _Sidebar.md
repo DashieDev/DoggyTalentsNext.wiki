@@ -10,5 +10,6 @@
     - [Creative Exclusive](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#creative-exclusive)
     - [Removed/Legacy Items](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#removedlegacy)
 - [[Talents]]
+    - [Black Pelt]()
 - [[Behaviors]]
 - [[For Developers and Creators]]
