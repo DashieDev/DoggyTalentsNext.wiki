@@ -142,6 +142,7 @@ ________________________________________________________________________________
 Use the roaring whistle and unleash your dog's inner roar! 
 
 The duration of the stun effects and damage per roar will increase and the cooldown time before your dog's next roar will decrease per level. 
+
 ![roaringgale](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/72eb2d0f-bd5f-4a8f-9778-2f1abba2c3f0)
 
 Mastering this skill will set the cooldown time to 40 ticks (2 seconds), and the effect duration will be set to 70 ticks (3.5 seconds).
