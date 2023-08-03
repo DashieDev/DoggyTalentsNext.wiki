@@ -1,8 +1,69 @@
+# Items
 Documentations for all of the items currently in the mod.
-# Utilities
-This section consists of items that can be used to interact with and manage your dogs.
-## Whistle ![whistle_icon](https://github.com/DashieDev/DoggyTalentsNext/blob/53a2620fb2e6bc2699556816fbaf70a78e4062f8/images/Icons/whistle.png?raw=true)
-Use this item to give your dog commands that he can listen to. Different commands are expressed via several modes. To start using, ```Shift+Right Click``` with the item in the main hand and a GUI will open. For more informations, see [Whistle](https://github.com/DashieDev/DoggyTalentsNext/wiki/Whistle)
-## Conducting Bone ![conducting_bone_icon](https://github.com/DashieDev/DoggyTalentsNext/blob/1.19.2-master$wiki/images/Icons/conducting_bone.png?raw=true)
-Use this item to summon your dog from **ANYWHERE** in the world! Or teleport him back to his bed remotely from **ANYWHERE** in the world. For more information see [Conducting Bone](https://github.com/DashieDev/DoggyTalentsNext/wiki/Conducting-Bone)
+## Blocks
+- Dog Bed <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/6c26b113-ed0b-4aa2-98b1-befc019ce68f" width=20px height=20px>
+- Dog Bath <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/523b62a7-2090-49db-a2fd-a3f57345ec94" width=20px height=20px>
+- Food Bowl <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/538366c7-7cbb-42bf-9fee-8bf55a93cf4a" width=24px height=24px>
 
+## Throwable
+- Throw Bone ![throw_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/2c939355-dcae-42c8-974f-d5fb3b790e10)
+- Throw Stick ![throw_stick](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/d4bb1268-878b-4186-bae2-09a763ca683d)
+## Treats
+- Training Treat ![training_treat](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/b577219b-9791-4c49-8b17-95b91c153c6f)
+- Super Treat ![super_treat](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/08333d42-5492-45d6-97d1-6353c996a862)
+- Master Treat ![master_treat](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/0e153ef1-2633-4f90-a59e-6cdc24c925eb)
+- Dire Treat ![dire_treat](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/fd8ed621-067b-4f1c-b35d-4d563e33fe21)
+## Utilities
+- Whistle ![whistle](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/6bd6b740-d5fb-421f-9d3d-28dab4a55efc)
+- Conducting Bone <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/9ce6cfc1-d4da-4071-b286-9c26379c251d" width=16px height=16px>
+- Canine Tracker <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/d65f53d0-4f1b-4214-a8bd-088c473326eb" width=16px height=16px>
+- Breeding Bone ![breeding_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1048b988-bc09-4e61-a7be-ac6f9665d77c)
+- Doggy Charm <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/617c3823-9b62-4d78-b123-60929475127e" width=16px height=16px>
+- Radio Collar ![radio_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/34295f2f-a113-4495-aa83-87ff62c57224)
+- Treat Bag
+- Energizer Stick ![energizer_stick](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a7946457-fcc8-4870-8f13-3a89b63b1a6b)
+- Band-Aid ![bandaid](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/85d98b20-5778-4ca2-bcd3-c89312fd0246)
+- Amnesia Bone <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1dbf186e-7790-42ab-9823-3024021147ba" width=16px height=16px>
+- Snorkel (in-dev)
+## Combat
+- Suspicious-looking Sickle (in-dev)
+- Samurai Armor (in-dev)
+## Food
+- Egg Sandwich <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a967401a-d6a4-4879-91b9-e58d7c4a0c4c" width=16px height=16px>
+## Customization
+### Dyable
+- Wool Collar ![wool_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/94c190e6-2988-41fe-94e7-28a8ad4403ff)
+- Cape ![cape_coloured](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/b91fda07-cfa0-4d61-98a6-4a7af6334ed5)
+- Bowtie  ![bowtie](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/990ce2c0-4000-4631-9c5a-8fc08761652e)
+- Chopin Wig ![wig](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/bdccc087-aac3-46ed-ad2c-796d09831ddd)
+- Bach Wig <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e5e6114b-65de-4374-9871-7796c3923ba2" width=16px height=16px>
+### Non-dyeable
+- Spotted Collar ![spotted_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/de0d28cb-07f1-4968-be05-b5c56fe7e68c)
+- Multicolored Collar ![multicoloured_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/0220c3ed-b7f1-4154-8663-92244fb5458e)
+- Tartan Cape ![cape](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/99ee3e3d-4e99-4088-b19c-e0b2626895e7)
+- Dog Sunglasses ![sunglasses](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/d2b2a9be-76ce-4c7c-82cc-e6951fb5feef)
+- Leather Jacket ![leather_jacket](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/17512cf6-3100-4120-b67f-b32729b1c104)
+- Guard Suit ![guard_suit](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/3c044d48-b310-47c9-b223-e48351670c7b)
+- Conan Suit <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/08698f82-9bd5-4215-9128-e806e2535db0" width=16px height=16px>
+- Pianist Suit ![pianist_suit](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/603735aa-2eb2-4c99-b805-91c3f0416bcd)
+- Death Hood ![death_hood](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/cfc44e8b-ea3f-4743-9ac2-711c346febf9)
+- Smarty Glasses ![smarty_glasses_item](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/440f53be-31ae-43c6-b99c-6882178060c3)
+- Beastars's Female Uniform <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/7bb9ec5c-ddb2-4d9f-910d-b76e0da54a3e" width=16px height=16px>
+
+- Beastars's Male Uniform <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f6733426-3ba6-44b6-bc5b-88f331845a91" width=16px height=16px>
+### Others
+- Magnifying Bone <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1920c1b1-2a79-4249-a1e3-34318e2a93f4" width=16px height=16px>
+- Shrinking Mallet <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8e8e2cc5-a402-460c-b083-42f9a44a4bd8" width=16px height=16px>
+## Creative exlusive
+- Creative Collar ![creative_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/2df7a71b-0ece-45f5-9c60-f342521a745f)
+- Creative Canine Tracker ![creativek9tracker](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f66a73a3-c952-4540-8fa3-997c6fba240b)
+
+## Removed/Legacy items.
+- Collar Shears ![collar_shears](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8fc76590-968b-4502-9939-85cc15b4cffb)
+- Big Bone ![big_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/66799b22-4fe4-471f-b82a-347225394297)
+- Tiny Bone ![tiny_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1d7ebeb7-535f-45e9-9f3e-164863fe3c94)
+- Command Emblem ![command_emblem](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/c403b7db-a7ca-4734-91d2-769a690c6a0e)
+- Creative Radar ![creative_radar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/cb7753fd-65c8-424a-a47c-656571040585)
+- Radar ![radar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a6ef45f7-da3c-44cb-9618-e990b022111c)
+- Chew Stick ![chew_stick](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/be90c1db-9ac4-4003-9dae-fb74b70ff64c)
+- Change Dog Owner ![owner_change](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a5870e92-ab2c-4bcb-aabf-7b2b3bd709f4)
