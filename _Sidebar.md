@@ -1,13 +1,14 @@
 # **[[Home]]**
 - [[Items]]
-    - [Blocks]
-    - [Throwable]
-    - [Treats]
-    - [Utilities]
-    - [Utilities]
-
-
-
+    - [Blocks](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#blocks)
+    - [Throwable](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#throwable)
+    - [Treats](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#treats)
+    - [Utilities](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#utilities)
+    - [Combat](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#combat)
+    - [Food](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#food)
+    - [Customization](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#customization)
+    - [Creative Exclusive](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#creative-exclusive)
+    - [Removed/Legacy Items](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#removedlegacy)
 - [[Talents]]
 - [[Behaviors]]
 - [[For Developers and Creators]]
