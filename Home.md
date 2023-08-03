@@ -29,17 +29,6 @@ And you, the responsible owner, should help them throughout the journey.
 Here you can find documentation about the mod, which includes, 
 crafting recipes, how certain behaviors work, how to care for your dogs, and more.
 
-## Table of content:
-- [Home]()
-  - [Getting started]()
-    - [Initial Summoning]()
-    - [Accessing The Dog's Menu]()
-- [Items](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items)
-- [Blocks](https://github.com/DashieDev/DoggyTalentsNext/wiki/Blocks)
-- [Talents](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents)
-- [Behaviors](https://github.com/DashieDev/DoggyTalentsNext/wiki/Behaviors)
-- [For Developers And Creators](https://github.com/DashieDev/DoggyTalentsNext/wiki/For-Developers-And-Creators)
-
 ## Getting started.
 Before anything, you must obtain ***a Trained Dog*** first.  
 There are currently two ways to achieve this:
