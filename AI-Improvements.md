@@ -9,4 +9,4 @@ Here are the documented AI Improvements.
 - Find Water if Burning.
 - Beg if Hungry
 - Owner Greeting.
-- Sneak to view Dog Name Damage Indicator   
+- Show Health in name when sneaking.
