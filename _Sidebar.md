@@ -1,6 +1,5 @@
 # **[[Home]]**
-
-+ [[Items]]
-+ [[Talents]]
-+ [[Behaviors]]
-+ [[For Developers and Creators]]
+## [[Items]]
+## [[Talents]]
+## [[Behaviors]]
+## [[For Developers and Creators]]
