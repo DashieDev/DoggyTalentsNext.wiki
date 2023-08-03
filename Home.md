@@ -7,7 +7,7 @@
 - **Enhancements** to the experience of having dogs as companions throughout the game
 - **Improvements** to the dogs' logic, making them more reliable and refined than vanilla Wolves/Dogs
 - **Talents** you can give to your dog to make him a good-er boy!
-- **Locate** your dog with the Radio Colar and the Radar, and never lost track of your dog's location again!
+- **Locate** your dog with the Radio Collar and the Radar, and never lost track of your dog's location again!
 - **Revive** your dog, allow your dog to rise again from the dead, and never lose your dog permanently again.
 - **Play Fetch** with your dog
 - **Accessories** to provide your dogs some style and make them stand out like a superstar!
@@ -23,7 +23,7 @@ Imagine playing a Piano Concerto, you as the pianist and the dogs as the orchest
 When the two sounds are being played, it creates **harmony**, which our ears love so much. 
 Thus, the orchestra doesn't **overwhelm** but **empowers** the pianist. The mod is and will be designed along that principle. 
 The dogs should accompany the player well while not becoming overpowered in the context. 
-Although when on-demand, sufficient abilities should be granted to them, but, they should be required to work to achieve those. 
+Although when on-demand, sufficient abilities should be granted to them, they should be required to work to achieve those. 
 And you, the responsible owner, should help them throughout the journey.
 
 Here you can find documentation about the mod, which includes, 
