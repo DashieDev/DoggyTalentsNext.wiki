@@ -1,7 +1,9 @@
 # Modes
 - These control how the dog reacts to other entities and interacts with you.
+     
+    
+    ![257836890-df96accf-9775-49f6-9747-bb0489c35a92](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8156dea5-c2ed-4e20-8aa4-0973238421d4)
 
-    ![2023-08-02_20 58 08](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/df96accf-9775-49f6-9747-bb0489c35a92)
 
 The tips of each mode appear when you hover above the modes.
 ### Docile (D)
@@ -39,16 +41,16 @@ Check out [Immortal Dogs]() for more information.
 # Hunger
 - The number in between represents how many hunger points the dog has left. 
   
-    ![2023-08-02_21 23 22](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f534dc7a-e669-4011-869c-4b5e50873e6c)
+    ![ddbfaf](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/92b9a527-21cb-4788-aad6-6eb7d4f382a9)
 
 - The maximum number of hunger points a dog can have is **`120`**. Once this number reaches **`0`**, the dog will begin to take damage *(basically starving)* until it either **dies** or reaches **`1 HP`**.
 - This feature is said to balance out the OP-ness of the talents itself.
 
 # Genders
-- *(Biological)* Genders affect how dogs breed. These are configurable. With genders enabled, dogs are distinguished as **`Female`** and **`Male`** dogs (represented by their respective (F) and (M) above the dog name at the right side). 
+- *(Biological)* Genders affect how dogs breed. These are configurable. With genders enabled, dogs are distinguished as **`Female`** and **`Male`** dogs (represented by their respective (F) and (M) above the dog name on the right side). 
 
-- Dogs of each gender will only breed with those that is opposite to their gender. So be careful when using the [Breeding Bone <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1048b988-bc09-4e61-a7be-ac6f9665d77c" width=16px height=16px>]().
+- Dogs of each gender will only breed with those that are opposite to their gender. So be careful when using the [Breeding Bone <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1048b988-bc09-4e61-a7be-ac6f9665d77c" width=16px height=16px>]().
 
-    ![2023-08-02_21 35 30](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/61e1c402-5e7c-4d68-acc1-74c68ca41cf0)
+    ![257847917-61e1c402-5e7c-4d68-acc1-74c68ca41cf0](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/931f3298-5f4d-483d-9ac5-9ecbb42c271c)
 
 
