@@ -34,7 +34,7 @@ In this mode, your dog will **follow you** but will not attack anything unless y
 ### Incapacitated (I)
 Check out [Immortal Dogs]() for more information.
 - In this mode, your dog's health will be fixed at 1/2 of a heart (1 HP) and will not reach 0, preventing the dog from dying.
-- In this mode, your dog will be covered in blood and it **will not attack nor will let you interact with it** (except sitting down). The dog will eventually exit this mode once its health reaches above 1 HP, however, it will not be at full health after exiting this mode. 
+- In this mode, your dog will be covered in blood and it **will not attack nor will let you interact with it** (except sitting down).
 - To force the dog to exit the mode at full health, feed it a Cake or a Totem of Undying. 
 - This mode can be turned off in the configuration settings.
 
