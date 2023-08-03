@@ -22,4 +22,4 @@ If the unimaginable happens and they do die right click the bed to revive them.
 ![dogbeduse2](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/aa45580a-4e59-44ce-99d7-c38c6c0dee0e)
 
 # Trivia
-This item is useful if [Immortal Dogs]() are disabled. Otherwise, it only serves as a decorating block.
+This item is useful if [Immortal Dogs]() are disabled. Otherwise, unless you bring your dog to The End, it only serves as a decorating block.
