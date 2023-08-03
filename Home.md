@@ -65,6 +65,6 @@ Right-click the Dog anytime with the item in either hand and the GUI will open. 
 ## Note
 - Trained Dogs are now become [Immortal](https://github.com/DashieDev/DoggyTalentsNext/wiki/Immortal-Dogs).
 - They can only be bred by [Breeding Bones <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1048b988-bc09-4e61-a7be-ac6f9665d77c" width=16px height=16px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Breeding-Bone).
-- They have [nourishment points](https://github.com/DashieDev/DoggyTalentsNext/wiki/#Hunger) which means having food in your inventory is a must. You don't want your furry friend to starve.
+- They have [nourishment points](https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats#hunger) which means having food in your inventory is a must. You don't want your furry friend to starve.
 
 _After you finish these steps. Here comes the fun part ;)...!_
