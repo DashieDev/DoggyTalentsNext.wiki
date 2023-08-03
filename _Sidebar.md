@@ -2,6 +2,10 @@
 - [[Items]]
     - [Blocks]
     - [Throwable]
+    - [Treats]
+    - [Utilities]
+    - [Utilities]
+
 
 
 - [[Talents]]
