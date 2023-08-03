@@ -68,7 +68,7 @@ To begin interacting with your dog, a **Stick**
 ![stick](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/2fabdf33-05ed-44cd-b5a8-cca0bc0702cf) 
 can be used to access the dog's Menu. 
 
-Right-click the Dog anytime with the item in either hand and the GUI will open. From there you can start customizing your dog, naming him, adjusting your dog mode, etc. More information can be found in [Dog Menu]().
+Right-click the Dog anytime with the item in either hand and the GUI will open. From there you can start customizing your dog, naming him, adjusting your dog mode, etc. More information can be found in [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu).
 
 ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8cb5da30-ae19-4fe3-b758-6fe6fd98e9b6)
 
