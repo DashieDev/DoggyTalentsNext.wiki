@@ -52,10 +52,13 @@ Allows you to ride your dog anywhere at speed. Every level allows your dog to ju
 
 To get on your dog have an empty hand and jump and right-click on the dog to ride.
 ____________________________________________________________________________________________________________________________________
-## Pack Puppy *(visual update soon)*
+## Pack Puppy
 
 Each level gives your dog 3 inventory slots in its, PackPuppy GUI. 
-To open the GUI right click on your while sneaking. 
+To open the GUI, press **`E`** to access your inventory, then navigate to **`Dog Inventories`**. 
+![DoggyDash-min](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/b9b8e987-b44e-4550-8044-71cf7b13ed68)
+
+![Pack Puppy](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/ee3e1ccb-69ec-4f9e-a003-71961b0ed7bb)
 
 At level 5, your dog will, also automatically pick up any nearby items if, it has space in its inventory.
 ____________________________________________________________________________________________________________________________________
@@ -82,7 +85,9 @@ A dog with this skill can sniff out nearby creepers and will snarl to warn you. 
 
 Mastering this skill will make your dog capable of attacking creepers Your dog will reset the creeper's detonation timer with each attack.
 ____________________________________________________________________________________________________________________________________
-## Doggy Dash *(visual update soon)*
+## Doggy Dash
+
+![DoggyDash-min](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/6dc7e3db-5a11-4c7f-8cea-a9246bea2e78)
 
 Increases your dog's movement speed while chasing a target and while it is being ridden (with Wolf Mount talent). Every level grants a 12%% increase, and mastering it grants an additional 15%% increase.
 ____________________________________________________________________________________________________________________________________
