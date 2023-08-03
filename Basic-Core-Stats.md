@@ -27,7 +27,7 @@ In this mode, your dog will **follow you** and will **attack any mob that draws 
 In this mode, your dog will **follow you *closely***, and will **attack any mob that draws near**.
 
 - **Guard Flat (Gb)** : Won't attack Piglins and Endermen.
-- **Guard Minor (Gm)** : Won't attack Piglins and Endermen. If [Creeper Sweeper]() is maxed, the dog will attack Creepers.
+- **Guard Minor (Gm)** : Won't attack any mobs, but will growl to warn you if any hostile mobs get close with the exception of dogs who have the Creeper Sweeper Talent, which in that case, they will only growl if the mob is a creeper (configurable).
 
 ### Tactical (T)
 In this mode, your dog will **follow you** but will not attack anything unless you use the [Whistle <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/6bd6b740-d5fb-421f-9d3d-28dab4a55efc">]() to attack the entity you **`Right click`** **with the item in hand.**
