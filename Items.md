@@ -1,9 +1,9 @@
 # Items
 Documentations for all of the items currently in the mod.
 ## Blocks
-- Dog Bed <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/6c26b113-ed0b-4aa2-98b1-befc019ce68f" width=20px height=20px>
-- Dog Bath <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/523b62a7-2090-49db-a2fd-a3f57345ec94" width=20px height=20px>
-- Food Bowl <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/538366c7-7cbb-42bf-9fee-8bf55a93cf4a" width=24px height=24px>
+Dog Bed <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/6c26b113-ed0b-4aa2-98b1-befc019ce68f" width=20px height=20px>
+Dog Bath <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/523b62a7-2090-49db-a2fd-a3f57345ec94" width=20px height=20px>
+Food Bowl <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/538366c7-7cbb-42bf-9fee-8bf55a93cf4a" width=24px height=24px>
 
 ## Throwable
 - Throw Bone ![throw_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/2c939355-dcae-42c8-974f-d5fb3b790e10)
