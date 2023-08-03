@@ -1,5 +1,5 @@
 # Behaviors
-Here are all of the Behaviors documented in DTM.
+Here are all of the Behaviors documented in DTN.
 
 - [Basic Core Stats](https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats) (Mode/Hunger/Gender)
 - [Leveling Systems](https://github.com/DashieDev/DoggyTalentsNext/wiki/Leveling-Systems)
