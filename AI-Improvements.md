@@ -11,3 +11,4 @@ Here are the documented AI Improvements.
 - Beg if Hungry
 - Owner Greeting.
 - Show Health in dog's name when sneaking.
+- Auto-eat from nearby PackPuppy dogs who have eligible food when hungry.
