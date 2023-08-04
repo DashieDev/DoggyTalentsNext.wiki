@@ -22,4 +22,6 @@
 
 *- Johann Sebastian Bach by E. G. Haussmann, 1746 -* [^1]
 
+- Dogs wearing this have a 0.15% chance of dropping a **Doggy Talents's Music Disc** upon killing a mob.
+
 [^1]: https://en.wikipedia.org/wiki/Johann_Sebastian_Bach 
