@@ -56,7 +56,6 @@ ________________________________________________________________________________
 
 Each level gives your dog 3 inventory slots in its, PackPuppy GUI. 
 To open the GUI, press **`E`** to access your inventory, then navigate to **`Dog Inventories`**. 
-![DoggyDash-min](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/b9b8e987-b44e-4550-8044-71cf7b13ed68)
 
 ![Pack Puppy](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/ee3e1ccb-69ec-4f9e-a003-71961b0ed7bb)
 
