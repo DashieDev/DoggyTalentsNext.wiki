@@ -10,7 +10,7 @@
     - [Customization](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#customization)
     - [Creative Exclusive](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#creative-exclusive)
     - [Removed/Legacy Items](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#removedlegacy)
-    - [Disc List](https://github.com/DashieDev/DoggyTalentsNext/wiki/Disc-List)
+    - [Discs](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs)
 - [[Talents]]
 - [[Behaviors]]
 - [[For Developers and Creators]]
