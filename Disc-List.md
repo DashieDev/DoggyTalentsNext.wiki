@@ -6,6 +6,7 @@ author. [^1](https://www.welltemperedclavier.org/index.html) [^2](https://kimiko
 
 The items can be obtained while equipping [Bach's Wig](https://github.com/DashieDev/DoggyTalentsNext/wiki/Bach-Wig) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e5e6114b-65de-4374-9871-7796c3923ba2" width=16px height=16px>.
 
+Tracks:
 +  J.S Bach - Art Of Fugue: Contrapunctus XI [BWV 1080] [Kimiko Ishizaka]<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/61554666/27610704-5c59-4de4-abfe-640e875edb8c" width=30px height=30px>
 +  J.S Bach - WTC I: Fugue in C# Minor [BWV 849] [Kimiko Ishizaka]<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/61554666/e1da62b7-2314-4e52-a3a4-cc26647f297f" width=30px height=30px>
 
@@ -15,4 +16,5 @@ Track based on the soundtrack of the popular game Okami [^3](https://en.wikipedi
 
 The items can be obtained while equipping [Bach's Wig](https://github.com/DashieDev/DoggyTalentsNext/wiki/Bach-Wig) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e5e6114b-65de-4374-9871-7796c3923ba2" width=16px height=16px>.
 
+Tracks:
 + Okami - "Ryoshima Coast" [Arr. DashieDev for Organ] <img src="https://github.com/DashieDev/DoggyTalentsNext/blob/1.19.2-master/src/main/resources/assets/doggytalents/textures/item/disc_okami_ryoshima_coast_arr.png?raw=true" width=30px height=30px> 
