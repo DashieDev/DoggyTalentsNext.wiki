@@ -1,7 +1,7 @@
 # Bach Wig <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e5e6114b-65de-4374-9871-7796c3923ba2" width=30px height=30px>
 *ID: **`doggytalents:bach_wig`***
 
-**Bach Wig** is a dyable equipable material that helps your dog impersonates a very famous composer.
+**Bach Wig** is a non-dyeable equipable item that helps your dog impersonate a very famous composer.
 
 ![2023-08-01_18 51 47](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/6673c3f2-af33-463b-8844-2321ac72ca57)
 
