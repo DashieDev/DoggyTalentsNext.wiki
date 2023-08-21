@@ -1,4 +1,3 @@
-# **Talents**
 The list and documentation of all of the talents currently present in the mod. 
 
 Upcoming talents may also be here... Stay tuned for more crazy tricks that your pups can do!!!
