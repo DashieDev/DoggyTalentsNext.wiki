@@ -1,4 +1,3 @@
-# Items
 Documentations for all of the items currently in the mod.
 ## Blocks
 - [Dog Bed <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/6c26b113-ed0b-4aa2-98b1-befc019ce68f" width=20px height=20px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Bed)
