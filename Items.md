@@ -56,6 +56,13 @@ Documentations for all of the items currently in the mod.
 ### Others
 - [Magnifying Bone](https://github.com/DashieDev/DoggyTalentsNext/wiki/MAgnifying-Bone) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1920c1b1-2a79-4249-a1e3-34318e2a93f4" width=16px height=16px>
 - [Shrinking Mallet](https://github.com/DashieDev/DoggyTalentsNext/wiki/Shrinking-Mallet) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8e8e2cc5-a402-460c-b083-42f9a44a4bd8" width=16px height=16px>
+## Discs
+### Bach
+- [J.S Bach - Art Of Fugue: Contrapunctus XI [BWV 1080] [Kimiko Ishizaka]](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/61554666/27610704-5c59-4de4-abfe-640e875edb8c" width=23px height=23px>
+- [J.S Bach - WTC I: Fugue in C# Minor [BWV 849] [Kimiko Ishizaka]](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/61554666/e1da62b7-2314-4e52-a3a4-cc26647f297f" width=23px height=23px>
+
+#### Okami
+- [Okami - "Ryoshima Coast" [Arr. DashieDev for Organ]](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs) <img src="https://github.com/DashieDev/DoggyTalentsNext/blob/1.19.2-master/src/main/resources/assets/doggytalents/textures/item/disc_okami_ryoshima_coast_arr.png?raw=true" width=20px height=20px>
 ## Creative exclusive
 - [Creative Collar](https://github.com/DashieDev/DoggyTalentsNext/wiki/Creative-Collar) ![creative_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/2df7a71b-0ece-45f5-9c60-f342521a745f)
 - [Creative Canine Tracker](https://github.com/DashieDev/DoggyTalentsNext/wiki/Creative-Canine-Tracker) ![creativek9tracker](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f66a73a3-c952-4540-8fa3-997c6fba240b)
@@ -69,10 +76,3 @@ Documentations for all of the items currently in the mod.
 - [Radar](https://github.com/DashieDev/DoggyTalentsNext/wiki/Radar) ![radar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a6ef45f7-da3c-44cb-9618-e990b022111c)
 - [Chew Stick](https://github.com/DashieDev/DoggyTalentsNext/wiki/Chew-Stick) ![chew_stick](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/be90c1db-9ac4-4003-9dae-fb74b70ff64c)
 - [Change Dog Owner](https://github.com/DashieDev/DoggyTalentsNext/wiki/Change-Dog-Owner) ![owner_change](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a5870e92-ab2c-4bcb-aabf-7b2b3bd709f4)
-## Discs
-### Bach
-- [J.S Bach - Art Of Fugue: Contrapunctus XI [BWV 1080] [Kimiko Ishizaka]]() <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/61554666/27610704-5c59-4de4-abfe-640e875edb8c" width=23px height=23px>
-- [J.S Bach - WTC I: Fugue in C# Minor [BWV 849] [Kimiko Ishizaka]]() <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/61554666/e1da62b7-2314-4e52-a3a4-cc26647f297f" width=23px height=23px>
-
-#### Okami
-- [Okami - "Ryoshima Coast" [Arr. DashieDev for Organ]]() <img src="https://github.com/DashieDev/DoggyTalentsNext/blob/1.19.2-master/src/main/resources/assets/doggytalents/textures/item/disc_okami_ryoshima_coast_arr.png?raw=true" width=20px height=20px>
