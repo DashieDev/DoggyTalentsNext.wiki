@@ -40,7 +40,7 @@ Here you can change your dog's name. Enter the new name in the black text box th
 ### Doggy Artifacts
 Here you can equip your doggos with various artifacts which will give your dogs awesome abilities!
 ![2023-08-21_20 59 00](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/eb05ec4f-8ecb-4ee6-b630-32115f5cb25d)
------------------
+
 At the bottom of the GUI, you'll have the tabs: Home (which you're currently on), Talents, Style, and Stats.
 
 ## Talents Tab 
