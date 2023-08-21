@@ -20,7 +20,7 @@ Documentations for all of the items currently in the mod.
 - [Breeding Bone ![breeding_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1048b988-bc09-4e61-a7be-ac6f9665d77c)](https://github.com/DashieDev/DoggyTalentsNext/wiki/Breeding-Bone)
 - [Doggy Charm <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/617c3823-9b62-4d78-b123-60929475127e" width=16px height=16px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Doggy-Charm)
 - [Radio Collar ![radio_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/34295f2f-a113-4495-aa83-87ff62c57224)](https://github.com/DashieDev/DoggyTalentsNext/wiki/Radio-Collar)
-- [Treat Bag]() ![bandaid](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8f14e3aa-f0bb-40e1-8296-af344d4f1438)
+- [Treat Bag](https://github.com/DashieDev/DoggyTalentsNext/wiki/Treat-Bag) ![bandaid](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8f14e3aa-f0bb-40e1-8296-af344d4f1438)
 - [Energizer Stick](https://github.com/DashieDev/DoggyTalentsNext/wiki/Energizer-Stick) ![energizer_stick](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a7946457-fcc8-4870-8f13-3a89b63b1a6b)
 - [Band-Aid](https://github.com/DashieDev/DoggyTalentsNext/wiki/Band%E2%80%90Aid) ![bandaid](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/85d98b20-5778-4ca2-bcd3-c89312fd0246)
 - [Amnesia Bone](https://github.com/DashieDev/DoggyTalentsNext/wiki/Amnesia-Bone) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1dbf186e-7790-42ab-9823-3024021147ba" width=16px height=16px>
