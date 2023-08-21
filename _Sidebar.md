@@ -12,29 +12,29 @@
     - [Creative Exclusive](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#creative-exclusive)
     - [Removed/Legacy Items](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#removedlegacy)
 - [[Talents]]
-    - [Black Pelt](#black-pelt)
-    - [Guard Dog]
-    - [Hunter Dog]
-    - [Hell Hound]
-    - [Wolf Mount]
-    - [Pack Puppy ]
-    - [Pillow Paw]
-    - [Quick Healer]
-    - [Creeper Sweeper]
-    - [Doggy Dash]
-    - [Fisher Dog]
-    - [Happy Eater]
-    - [Pest Fighter]
-    - [Poison Fang]
-    - [Shepherd Dog]
-    - [Rescue Dog]
-    - [Roaring Gale]
-    - [Puppy Eyes]
-    - [Swimmer Dog]
-    - [Doggy Torch]
-    - [Doggy Armor]
-    - [Water Holder]
-    - [Doggy Tools]
-    - [Shock Absorber]
+    - [Black Pelt](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#black-pelt)
+    - [Guard Dog](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#guard-dog)
+    - [Hunter Dog](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#hunter-dog)
+    - [Hell Hound](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#hell-hound)
+    - [Wolf Mount](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#wolf-mount)
+    - [Pack Puppy](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#pack-puppy)
+    - [Pillow Paw](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#pillow-paw)
+    - [Quick Healer](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#quick-healer)
+    - [Creeper Sweeper](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#creeper-sweeper)
+    - [Doggy Dash](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#doggy-dash)
+    - [Fisher Dog](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#fisher-dog)
+    - [Happy Eater](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#happy-eater)
+    - [Pest Fighter](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#pest-fighter)
+    - [Poison Fang](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#poison-fang)
+    - [Shepherd Dog](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#shepherd-dog)
+    - [Rescue Dog](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#rescue-dog)
+    - [Roaring Gale](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#roaring-gale)
+    - [Puppy Eyes](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#puppy-eyes)
+    - [Swimmer Dog](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#swimmer-dog)
+    - [Doggy Torch](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#doggy-torch)
+    - [Doggy Armor](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#doggy-armor)
+    - [Water Holder](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#water-holder)
+    - [Doggy Tools](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#doggy-tools)
+    - [Shock Absorber](https://github.com/DashieDev/DoggyTalentsNext/wikiTalents#shock-absorber)
 - [[Behaviors]]
 - [[For Developers and Creators]]
