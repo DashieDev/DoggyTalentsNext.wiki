@@ -20,7 +20,7 @@ Documentations for all of the items currently in the mod.
 - [Breeding Bone ![breeding_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1048b988-bc09-4e61-a7be-ac6f9665d77c)](https://github.com/DashieDev/DoggyTalentsNext/wiki/Breeding-Bone)
 - [Doggy Charm <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/617c3823-9b62-4d78-b123-60929475127e" width=16px height=16px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Doggy-Charm)
 - [Radio Collar ![radio_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/34295f2f-a113-4495-aa83-87ff62c57224)](https://github.com/DashieDev/DoggyTalentsNext/wiki/Radio-Collar)
-- [Treat Bag] Haven't documented
+- [Treat Bag]() ![bandaid](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8f14e3aa-f0bb-40e1-8296-af344d4f1438)
 - [Energizer Stick](https://github.com/DashieDev/DoggyTalentsNext/wiki/Energizer-Stick) ![energizer_stick](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a7946457-fcc8-4870-8f13-3a89b63b1a6b)
 - [Band-Aid](https://github.com/DashieDev/DoggyTalentsNext/wiki/Band%E2%80%90Aid) ![bandaid](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/85d98b20-5778-4ca2-bcd3-c89312fd0246)
 - [Amnesia Bone](https://github.com/DashieDev/DoggyTalentsNext/wiki/Amnesia-Bone) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1dbf186e-7790-42ab-9823-3024021147ba" width=16px height=16px>
@@ -67,3 +67,10 @@ Documentations for all of the items currently in the mod.
 - [Radar](https://github.com/DashieDev/DoggyTalentsNext/wiki/Radar) ![radar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a6ef45f7-da3c-44cb-9618-e990b022111c)
 - [Chew Stick](https://github.com/DashieDev/DoggyTalentsNext/wiki/Chew-Stick) ![chew_stick](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/be90c1db-9ac4-4003-9dae-fb74b70ff64c)
 - [Change Dog Owner](https://github.com/DashieDev/DoggyTalentsNext/wiki/Change-Dog-Owner) ![owner_change](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a5870e92-ab2c-4bcb-aabf-7b2b3bd709f4)
+## Discs
+### Bach
+- [J.S Bach - Art Of Fugue: Contrapunctus XI [BWV 1080] [Kimiko Ishizaka]]() <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/61554666/27610704-5c59-4de4-abfe-640e875edb8c" width=23px height=23px>
+- [J.S Bach - WTC I: Fugue in C# Minor [BWV 849] [Kimiko Ishizaka]]() <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/61554666/e1da62b7-2314-4e52-a3a4-cc26647f297f" width=23px height=23px>
+
+#### Okami
+- [Okami - "Ryoshima Coast" [Arr. DashieDev for Organ]]() <img src="https://github.com/DashieDev/DoggyTalentsNext/blob/1.19.2-master/src/main/resources/assets/doggytalents/textures/item/disc_okami_ryoshima_coast_arr.png?raw=true" width=20px height=20px>
