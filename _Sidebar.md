@@ -8,9 +8,33 @@
     - [Combat](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#combat)
     - [Food](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#food)
     - [Customization](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#customization)
+    - [Discs](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs)
     - [Creative Exclusive](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#creative-exclusive)
     - [Removed/Legacy Items](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#removedlegacy)
-    - [Discs](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs)
 - [[Talents]]
+    - [Black Pelt](#black-pelt)
+    - [Guard Dog]
+    - [Hunter Dog]
+    - [Hell Hound]
+    - [Wolf Mount]
+    - [Pack Puppy ]
+    - [Pillow Paw]
+    - [Quick Healer]
+    - [Creeper Sweeper]
+    - [Doggy Dash]
+    - [Fisher Dog]
+    - [Happy Eater]
+    - [Pest Fighter]
+    - [Poison Fang]
+    - [Shepherd Dog]
+    - [Rescue Dog]
+    - [Roaring Gale]
+    - [Puppy Eyes]
+    - [Swimmer Dog]
+    - [Doggy Torch]
+    - [Doggy Armor]
+    - [Water Holder]
+    - [Doggy Tools]
+    - [Shock Absorber]
 - [[Behaviors]]
 - [[For Developers and Creators]]
