@@ -1,5 +1,5 @@
 # **[[Home]]**
-- [[Dog Menu}}
+- [[Dog Menu]]
 - [[Items]]
     - [Blocks](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#blocks)
     - [Throwable](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#throwable)
