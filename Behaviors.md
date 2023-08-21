@@ -1,4 +1,3 @@
-# Behaviors
 Here are all of the Behaviors documented in DTN.
 
 - [Basic Core Stats](https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats) (Mode/Hunger/Gender)
