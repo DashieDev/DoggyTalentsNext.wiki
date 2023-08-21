@@ -4,6 +4,7 @@
     - [Throwable](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#throwable)
     - [Treats](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#treats)
     - [Utilities](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#utilities)
+    - [Artifacts](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#artifacts)
     - [Combat](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#combat)
     - [Food](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#food)
     - [Customization](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#customization)
