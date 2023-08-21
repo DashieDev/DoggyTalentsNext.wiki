@@ -5,7 +5,6 @@ can be used to access the dog's Menu.*
 
 ![2023-08-02_22 18 42](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f71ea371-240c-4e48-a6cb-9f95edfea428)
 
-# Dog Menu
 ## Home Tab
 ### Basic Information
 The information in the top right (includes Health, Speed, Owner, Age, and Gender) shows the important and basic information about your dog. 
