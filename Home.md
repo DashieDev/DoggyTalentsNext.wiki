@@ -7,7 +7,7 @@
 - **Enhancements** to the experience of having dogs as companions throughout the game
 - **Improvements** to the dogs' logic, making them more reliable and refined than vanilla Wolves/Dogs
 - **Talents** you can give to your dog to make him a good-er boy!
-- **Locate** your dog with the Radio Collar and the Radar, and never lost track of your dog's location again!
+- **Locate** your dog with the Radio Collar and the Radar, and never lose track of your dog's location again!
 - **Revive** your dog, allow your dog to rise again from the dead, and never lose your dog permanently again.
 - **Play Fetch** with your dog
 - **Accessories** to provide your dogs some style and make them stand out like a superstar!
@@ -63,10 +63,11 @@ Right-click the Dog anytime with the item in either hand and the GUI will open. 
 
 
 ## Note:
-- Trained Dogs are now become [Immortal](https://github.com/DashieDev/DoggyTalentsNext/wiki/Immortal-Dogs).
+- Trained Dogs are now becoming [Immortal](https://github.com/DashieDev/DoggyTalentsNext/wiki/Immortal-Dogs).
 - They can only be bred by [Breeding Bones <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1048b988-bc09-4e61-a7be-ac6f9665d77c" width=16px height=16px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Breeding-Bone).
 - They have [nourishment points](https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats#hunger) which means having food in your inventory is a must. You don't want your furry friend to starve.
 
 See more in [Behaviors](https://github.com/DashieDev/DoggyTalentsNext/wiki/Behaviors)
 
-_After you finish these steps. Here comes the fun part ;)...!_
+Need more assistance?
+![DiscordBanner](https://github.com/DashieDev/DoggyTalentsNext/assets/61554666/6536cb95-8f02-4cce-b440-212b6b6baea9)
