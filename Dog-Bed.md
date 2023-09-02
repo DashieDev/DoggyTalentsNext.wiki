@@ -13,7 +13,7 @@ If the bed is owned by a dog, it will be his forever, even if broken and placed 
 |Matching wool <br>+ Any Planks|![dogbedcraft](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f691e1a2-ecd4-42df-ac96-806164054c5d)|
 
 ## Usage
-**`Shift click`** with your dog nearby with **BOTH** of your hands **emptied** and they will come and make the bed their own. 
+**`Shift (or crouch) + Right click`** with your dog nearby with **BOTH** of your hands **emptied** and they will come and make the bed their own. 
 
 ![dogbeduse](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/b90fe54e-9fb6-495c-aa11-8f64b3346fdb)
 
