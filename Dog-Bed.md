@@ -17,7 +17,7 @@ If the bed is owned by a dog, it will be his forever, even if broken and placed 
 
 ![dogbeduse](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/b90fe54e-9fb6-495c-aa11-8f64b3346fdb)
 
-If the unimaginable happens and they do die right click the bed to revive them.
+If the unimaginable happens and they do die **`Right click`** the bed to revive them.
 
 ![dogbeduse2](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/aa45580a-4e59-44ce-99d7-c38c6c0dee0e)
 
