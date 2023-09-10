@@ -3,8 +3,6 @@
 
 **Feathered Mantle** is a craftable artifact that makes your dog floats 
 
-![2023-08-01_15 14 18]()
-
 ## Obtaining
 ### Crafting
 |Ingredients|Recipe|
