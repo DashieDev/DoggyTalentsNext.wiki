@@ -6,6 +6,7 @@
 
 - **Enhancements** to the experience of having dogs as companions throughout the game
 - **Improvements** to the dogs' logic, making them more reliable and refined than vanilla Wolves/Dogs
+- **Animations** to make your dogs look more dynamic!
 - **Talents** you can give to your dog to make him a good-er boy!
 - **Locate** your dog with the Radio Collar and the Radar, and never lose track of your dog's location again!
 - **Revive** your dog, allow your dog to rise again from the dead, and never lose your dog permanently again.
