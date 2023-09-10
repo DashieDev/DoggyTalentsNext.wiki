@@ -1,6 +1,6 @@
 Here are the documented animations:
 
-- Idle
+- Idle (while standing and sitting)
 - SCATCHIE!!!!
 - Beg
 - BELLY RUB!!!
@@ -16,3 +16,4 @@ Here are the documented animations:
 - Death animations *~~oh no~~*
 - Hurt 
 
+Goodluck finding all of them ;)
