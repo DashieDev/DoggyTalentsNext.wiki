@@ -6,4 +6,4 @@ Here are all of the Behaviors documented in DTN.
 - [Immortal Dogs](https://github.com/DashieDev/DoggyTalentsNext/wiki/Immortal-Dogs)
 - Playing Tag (Documentation in Progress)
 - [AI Improvements](https://github.com/DashieDev/DoggyTalentsNext/wiki/AI-Improvements)
-- [Animation]()
+- [Animation](https://github.com/DashieDev/DoggyTalentsNext/wiki/Animation)
