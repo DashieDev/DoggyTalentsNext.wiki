@@ -1,3 +1,4 @@
+# Items
 Documentations for all of the items currently in the mod.
 ## Blocks
 - [Dog Bed <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/6c26b113-ed0b-4aa2-98b1-befc019ce68f" width=20px height=20px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Bed)
@@ -16,9 +17,11 @@ Documentations for all of the items currently in the mod.
 - [Whistle ![whistle](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/6bd6b740-d5fb-421f-9d3d-28dab4a55efc)](https://github.com/DashieDev/DoggyTalentsNext/wiki/Whistle)
 - [Conducting Bone <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/9ce6cfc1-d4da-4071-b286-9c26379c251d" width=16px height=16px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Conducting-Bone)
 - [Canine Tracker <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/d65f53d0-4f1b-4214-a8bd-088c473326eb" width=16px height=16px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Canine-Tracker)
+- [Radio Collar ![radio_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/34295f2f-a113-4495-aa83-87ff62c57224)](https://github.com/DashieDev/DoggyTalentsNext/wiki/Radio-Collar)
+- [Locator Orbs <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/984b6574-ce42-4520-813a-95545eea55a6" width=16px height=16px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Locator-Orbs)
+- [Empty Locator Orb <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/d35bc8f4-e824-4bbb-81ab-419b5825fc22" width=16px height=16px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Empty-Locator-Orb)
 - [Breeding Bone ![breeding_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1048b988-bc09-4e61-a7be-ac6f9665d77c)](https://github.com/DashieDev/DoggyTalentsNext/wiki/Breeding-Bone)
 - [Doggy Charm <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/617c3823-9b62-4d78-b123-60929475127e" width=16px height=16px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Doggy-Charm)
-- [Radio Collar ![radio_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/34295f2f-a113-4495-aa83-87ff62c57224)](https://github.com/DashieDev/DoggyTalentsNext/wiki/Radio-Collar)
 - [Treat Bag]() ![bandaid](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8f14e3aa-f0bb-40e1-8296-af344d4f1438)
 - [Energizer Stick](https://github.com/DashieDev/DoggyTalentsNext/wiki/Energizer-Stick) ![energizer_stick](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a7946457-fcc8-4870-8f13-3a89b63b1a6b)
 - [Band-Aid](https://github.com/DashieDev/DoggyTalentsNext/wiki/Band%E2%80%90Aid) ![bandaid](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/85d98b20-5778-4ca2-bcd3-c89312fd0246)
