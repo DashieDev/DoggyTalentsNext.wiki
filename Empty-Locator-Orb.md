@@ -1,3 +1,4 @@
+# Empty Locator Orb <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/d35bc8f4-e824-4bbb-81ab-419b5825fc22" width=30px height=30px>
 *ID: **`doggytalents:empty_locator_orb`***
 
 **Empty Locator Orb** is a material used to craft the **Power Orbs**.
