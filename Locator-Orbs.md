@@ -1,4 +1,5 @@
 # Locator Orbs <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/984b6574-ce42-4520-813a-95545eea55a6" width=30px height=30px>
+Here are the documented orbs:
 **Chi Orb** ![ChiPowerorb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/98a657dc-b014-4041-93ce-2dbad7ae11db) - The Orb of Wisdom and Knowledge.
 
 **Chu Orb** ![Chu_orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a9af4f1f-6dfc-4bad-9ff3-94804407692b) - The Orb of Loyalty and Faithfulness. 
@@ -39,7 +40,7 @@ By combining the respective dye for each orb color.
 |---|---|
 |Respective Dye <br>+ Empty Locator Orb|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/03983e5f-0972-4758-a9ce-996181116067" width=75% height=75%>
 ## Usage
-- **`Right click`** on your dog to quickly equip the item or use the Style tab.
+- **`Right click`** on your dog to quickly equip the item or use the Style tab within the [Dog Menu]#dog_menu.
 
 ## Trivia
 - It was introduced in DTN 1.16.0.
