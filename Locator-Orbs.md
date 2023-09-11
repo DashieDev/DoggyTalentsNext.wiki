@@ -21,7 +21,6 @@ By combining the respective dye for each orb color.
 
 **Chi Orb** <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/98a657dc-b014-4041-93ce-2dbad7ae11db" width=16px height=16px> - Magenta Dye ![magenta_dye](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/d878ab37-5bf1-461e-ab80-5958d7c07251)
 
-
 **Chu Orb** <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a9af4f1f-6dfc-4bad-9ff3-94804407692b" width=16px height=16px> - Light Blue Dye ![light_blue_dye](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/9ff7ba03-9f75-44e7-b79f-f6f2a15a2d6b)
 
 **Ko Orb** <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/2da49826-b74c-4184-bee2-82563f036f00" width=16px height=16px> - Purple Dye ![purple_dye](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f1506433-6558-4099-89f5-7ca64856611b)
@@ -34,13 +33,13 @@ By combining the respective dye for each orb color.
 
 **Shin Orb** <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/c53ea5b5-49fd-4854-bf29-2c044d2903c4" width=16px height=16px> - Green Dye ![green_dye](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/ea6a6289-9d51-4d30-b889-2a5a3970cad7)
 
-
 **Jin Orb** <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/884d0756-e575-4fe5-bccb-0df13a5cc31d" width=16px height=16px> - Red Dye ![red_dye](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/eec906fd-b3a2-45d2-9d63-474fb574f5ff)
 
-## Crafting
 |Ingredients|Recipe|
 |---|---|
 |Respective Dye <br>+ Empty Locator Orb|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/03983e5f-0972-4758-a9ce-996181116067" width=75% height=75%>
+## Usage
+- **`Right click`** on your dog to quickly equip the item or use the Style tab.
 
 ## Trivia
 - It was introduced in DTN 1.16.0.
