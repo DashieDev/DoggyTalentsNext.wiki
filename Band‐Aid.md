@@ -11,7 +11,7 @@
 |---|---|
 |Paper <br>+ Slime Balls|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/99c9ccdf-0881-4865-94f2-4814775fac97">|
 ## Usage
-- **`Right click`** on your dog to use the item.
+- **`Right click`** on your incapacitated dog to use the item.
 
 # Trivia
 - It was added to DTN 1.13.0.

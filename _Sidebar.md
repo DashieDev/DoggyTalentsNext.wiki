@@ -38,4 +38,4 @@
     - [Doggy Tools](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#doggy-tools)
     - [Shock Absorber](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#shock-absorber)
 - [[Behaviors]]
-- [[For Developers and Creators]]
+- For Developers and Creators (WIP)

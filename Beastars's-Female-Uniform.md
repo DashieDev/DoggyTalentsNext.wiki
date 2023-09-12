@@ -11,7 +11,7 @@
 |---|---|
 |Cape <br>+ Wool Collar<br>+ Paper<br>+ Yellow Dye<br>+ Light Blue Dye<br>+ Black Dye<br>+ Leather Boots|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/7a5a06cf-0f2f-4d54-9a9c-7abd97abb1c2" width=75% height=75%>
 ## Usage
-- **`Right click`** on your dog to quickly equip the item or use the Style tab.
+- **`Right click`** on your dog to quickly equip the item or use the Style tab within the [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu).
 
 ## Trivia
 - It was introduced in DTN 1.12.0.

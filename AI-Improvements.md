@@ -10,6 +10,6 @@ Here are the documented AI Improvements.
 - Find Water if Burning.
 - Beg if Hungry
 - Owner Greeting.
-- Show Health in dog's name when sneaking.
+- Show Health in the dog's name when sneaking.
 - Auto-eat from nearby PackPuppy dogs who have eligible food when hungry.
 - Stick to Owner/Flee when on Low Health.

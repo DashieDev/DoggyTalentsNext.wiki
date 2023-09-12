@@ -5,7 +5,7 @@
 
 ![2023-08-01_18 51 47](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/6673c3f2-af33-463b-8844-2321ac72ca57)
 
-
+- If worn by a Dog, while killing mobs, there's a chance of dropping a [Music Disc](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs).
 ## Obtaining
 ### Crafting
 |Ingredients|Recipe|

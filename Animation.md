@@ -16,4 +16,4 @@ Here are the documented animations:
 - Death animations *~~oh no~~*
 - Hurt 
 
-Goodluck finding all of them ;)
+Good luck finding all of them ;)

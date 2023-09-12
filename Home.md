@@ -70,7 +70,7 @@ Right-click the Dog anytime with the item in either hand and the GUI will open. 
 
 ...See more in [Behaviors](https://github.com/DashieDev/DoggyTalentsNext/wiki/Behaviors)
 
-## Table of Content:
+## Table of Contents:
 - [Basic Core Stats](https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats) (Mode/Hunger/Gender)
 - [Leveling Systems](https://github.com/DashieDev/DoggyTalentsNext/wiki/Leveling-Systems)
 - [Commands](https://github.com/DashieDev/DoggyTalentsNext/wiki/Commands)

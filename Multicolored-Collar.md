@@ -11,8 +11,7 @@
 |---|---|
 |Wool Collar <br>+ Red Dye<br>+ Orange Dye<br>+ Yellow Dye<br>+ Blue Dye<br>+ Lime Dye<br>+ Purple Dye <br>+ String|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f3cae87b-699b-4547-adc7-caa56a0568d8" width=75% height=75%>
 ## Usage
-- **`Right click`** on your dog to quickly equip the item or use the Style tab.
-
+- **`Right click`** on your dog to quickly equip the item or use the Style tab within the [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu).
 
 ## Trivia
 It was added in the original Doggy Talents.

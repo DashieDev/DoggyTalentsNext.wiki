@@ -2,22 +2,40 @@
 
 Here are the documented orbs:
 
-**Chi Orb** ![ChiPowerorb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/98a657dc-b014-4041-93ce-2dbad7ae11db) - The Orb of Wisdom and Knowledge.
+![all_orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/011f4dc9-147f-467a-b480-ce16ecfb59bd)
 
-**Chu Orb** ![Chu_orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a9af4f1f-6dfc-4bad-9ff3-94804407692b) - The Orb of Loyalty and Faithfulness. 
 
-**Ko Orb** ![Ko_orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/2da49826-b74c-4184-bee2-82563f036f00) - The Orb of Filial Piety. 
+**Chi Orb** ![ChiPowerorb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/98a657dc-b014-4041-93ce-2dbad7ae11db) *- The Orb of Wisdom and Knowledge.*
 
-**Gi Orb** ![gi_orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/4ade99a1-12fc-4402-ad3d-86da31ba826d) - The Orb of Justice and Morality.
+*ID: **`doggytalents:locator_chi_orb`***
 
-**Tei Orb** ![tei_orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/10d7a0ce-098d-4dbb-b33e-65c3ee6c8d5b) - The Orb of Brotherhood.
+**Chu Orb** ![Chu_orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a9af4f1f-6dfc-4bad-9ff3-94804407692b) *- The Orb of Loyalty and Faithfulness.*
 
-**Rei Orb** ![rei orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/503d4f68-96c3-4e1f-aa07-64829c13e7e5) - The Orb of Propriety and Respectability.
+*ID: **`doggytalents:locator_chu_orb`***
 
-**Shin Orb** ![shin orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/c53ea5b5-49fd-4854-bf29-2c044d2903c4) - The Orb of Trustworthiness and Credibility. 
+**Ko Orb** ![Ko_orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/2da49826-b74c-4184-bee2-82563f036f00) *- The Orb of Filial Piety.*
 
-**Jin Orb** ![jin_orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/884d0756-e575-4fe5-bccb-0df13a5cc31d) - Humanity and Benevolence. 
+*ID: **`doggytalents:locator_ko_orb`***
 
+**Gi Orb** ![gi_orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/4ade99a1-12fc-4402-ad3d-86da31ba826d) *- The Orb of Justice and Morality.*
+
+*ID: **`doggytalents:locator_gi_orb`***
+
+**Tei Orb** ![tei_orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/10d7a0ce-098d-4dbb-b33e-65c3ee6c8d5b) *- The Orb of Brotherhood.*
+
+*ID: **`doggytalents:locator_tei_orb`***
+
+**Rei Orb** ![rei orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/503d4f68-96c3-4e1f-aa07-64829c13e7e5) *- The Orb of Propriety and Respectability.*
+
+*ID: **`doggytalents:locator_rei_orb`***
+
+**Shin Orb** ![shin orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/c53ea5b5-49fd-4854-bf29-2c044d2903c4) *- The Orb of Trustworthiness and Credibility.*
+
+*ID: **`doggytalents:locator_shin_orb`***
+
+**Jin Orb** ![jin_orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/884d0756-e575-4fe5-bccb-0df13a5cc31d) *- The Orb of Humanity and Benevolence.*
+
+*ID: **`doggytalents:locator_jin_orb`***
 ## Obtaining
 ### Crafting
 By combining the respective dye for each orb color.
@@ -42,7 +60,7 @@ By combining the respective dye for each orb color.
 |---|---|
 |Respective Dye <br>+ Empty Locator Orb|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/03983e5f-0972-4758-a9ce-996181116067" width=75% height=75%>
 ## Usage
-- **`Right click`** on your dog to quickly equip the item or use the Style tab within the [Dog Menu]#dog_menu.
+- **`Right click`** on your dog to quickly equip the item or use the Style tab within the [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu).
 
 ## Trivia
 - It was introduced in DTN 1.16.0.

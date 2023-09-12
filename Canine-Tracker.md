@@ -15,11 +15,12 @@
 ## Usage
 - **`Right click`** to open up the GUI. 
 - Then, navigate to the dog that you want to track.
+
     ![k9tracker](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/884c3bef-0e5d-468f-8260-aae537118783)
 
 
 ## Trivia
-- The further you get away from your doggo, the text becomes less yellow.
+- The further you get away from your doggo, the text becomes less colored.
 - The maximum distance you can get away from your dog without the prompt: **`<Your dog> is here`**, is 6 blocks.
 - It was introduced in DTN 1.15.0.
 - The item is a reference to the **Canine Tracker** - a spiritual device given to Amaterasu by Princess Fuse from the popular game Okami.  

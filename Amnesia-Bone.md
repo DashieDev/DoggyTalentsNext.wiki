@@ -14,7 +14,7 @@ You can only use the item **8 times**.
 |Netherite Ingot<br>+ Blaze Rod<br>+ Nether Wart<br>+ Bone<br>+ Soul Sand|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a3c68f40-1a3d-4723-a12f-7e2c7fd1bc1c" width=75% height=75%>
 
 ## Usage
-- **`Right click`** to open the GUI. 
+- **`Right click`** on your dog to open the GUI. 
 ### General
 - **Ownership Change :** 
 1. The dog must have Obey Others set to **`true`**
@@ -34,6 +34,6 @@ You can only use the item **8 times**.
 - It will cost you 2 XP levels to untrain a maxed-out Talent. Otherwise, it would be 1 XP level.
 
 ## Trivia
-- After **Ownership Change** successfully, the other player will receive this message: "You are now the owner of **`<dog name>`**. Take good care of **`him/her`**". Otherwise, it'd be: "Your request to own **`<dog name>`** has been rejected."
+- After **Ownership Change** is successful, the other player will receive this message: "You are now the owner of **`<dog name>`**. Take good care of **`him/her`**". Otherwise, it'd be: "Your request to own **`<dog name>`** has been rejected."
 - It was introduced in DTN 1.12.0.
 - This item was suggested by *SilverstarShiro*.
