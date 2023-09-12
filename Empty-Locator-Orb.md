@@ -14,7 +14,7 @@
 
 ## Trivia
 - It was introduced in DTN 1.16.0.
-- A direct reference to **The Satomi Power Orbs** from the game **OKAMI** [^1]
+- The item is a direct reference to **The Satomi Power Orbs** from the game **OKAMI** [^1]
   
   <img src="https://static.wikia.nocookie.net/okami/images/e/e5/EightCanine.jpg/revision/latest?cb=20101219102206" width=75% height=75%>
 
