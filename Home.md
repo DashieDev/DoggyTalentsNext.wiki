@@ -68,7 +68,47 @@ Right-click the Dog anytime with the item in either hand and the GUI will open. 
 - They can only be bred by [Breeding Bones <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1048b988-bc09-4e61-a7be-ac6f9665d77c" width=16px height=16px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Breeding-Bone).
 - They have [nourishment points](https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats#hunger) which means having food in your inventory is a must. You don't want your furry friend to starve.
 
-See more in [Behaviors](https://github.com/DashieDev/DoggyTalentsNext/wiki/Behaviors)
+...See more in [Behaviors](https://github.com/DashieDev/DoggyTalentsNext/wiki/Behaviors)
+
+## Table of Content:
+- [Basic Core Stats](https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats) (Mode/Hunger/Gender)
+- [Leveling Systems](https://github.com/DashieDev/DoggyTalentsNext/wiki/Leveling-Systems)
+- [Commands](https://github.com/DashieDev/DoggyTalentsNext/wiki/Commands)
+- [Items](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items)
+  - [Blocks](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#blocks)
+  - [Throwable](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#throwable)
+  - [Treats](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#treats)
+  - [Utilities](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#utilities)
+  - [Artifacts](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#artifacts)
+  - [Combat](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#combat)
+  - [Food](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#food)
+  - [Customization](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#customization)
+  - [Discs](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs)
+- [Talents](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents)
+  - [Black Pelt](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#black-pelt)
+  - [Guard Dog](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#guard-dog)
+  - [Hunter Dog](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#hunter-dog)
+  - [Hell Hound](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#hell-hound)
+  - [Wolf Mount](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#wolf-mount)
+  - [Pack Puppy](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#pack-puppy)
+  - [Pillow Paw](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#pillow-paw)
+  - [Quick Healer](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#quick-healer)
+  - [Creeper Sweeper](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#creeper-sweeper)
+  - [Doggy Dash](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#doggy-dash)
+  - [Fisher Dog](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#fisher-dog)
+  - [Happy Eater](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#happy-eater)
+  - [Pest Fighter](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#pest-fighter)
+  - [Poison Fang](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#poison-fang)
+  - [Shepherd Dog](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#shepherd-dog)
+  - [Rescue Dog](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#rescue-dog)
+  - [Roaring Gale](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#roaring-gale)
+  - [Puppy Eyes](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#puppy-eyes)
+  - [Swimmer Dog](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#swimmer-dog)
+  - [Doggy Torch](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#doggy-torch)
+  - [Doggy Armor](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#doggy-armor)
+  - [Water Holder](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#water-holder)
+  - [Doggy Tools](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#doggy-tools)
+  - [Shock Absorber](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#shock-absorber)
 
 -------------------------------------
 Need more assistance?
