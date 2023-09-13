@@ -1,19 +1,22 @@
 # **[[Home]]**
 
-<details open>
+<details>
   <summary>
   <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu">Dog Menu</a>
   </summary> 
+  <br>
 <ul>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/ItemsDog-Menu#home-tab">Home</a></li>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu#talents-tab">Talents</a></li>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu#style">Style</a></li>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#Dog-Menu#stats-tab">Stats</a></li>
 </details>
+
 <details>
   <summary>
   <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Items">Items</a>
   </summary>
+  <br> 
 <ul>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#blocks">Blocks</a></li>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#throwable">Throwable</a></li>
@@ -31,6 +34,7 @@
   <summary>
   <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents">Talents</a>
   </summary> 
+  <br> 
 <ul>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#black-pelt">Black Pelt</a></li>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#guard-dog">Guard Dog</a></li>
@@ -60,5 +64,23 @@
 </ul>
 </details>
 
-- [[Behaviors]]
-- For Developers and Creators (WIP)
+<details>
+  <summary>
+  <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Behavior">Behavior</a>
+  </summary> 
+  <br>
+<ul>
+  <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/AI-Improvements">AI Improvements</a></li>
+  <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Animation">Animation</a></li>
+  <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats">Basic Core Stats
+</a></li>
+  <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Leveling-Systems">Leveling Systems
+</a></li>
+  <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Commands">Commands</a></li>
+  <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Immortal-Dogs">Immortal Dogs</a></li>
+  <li>Playing Tag (Documentation in Progress)</li>
+</details>
+<details>
+  <summary>
+  For Developers and Creators (WIP)
+  </summary> 
