@@ -32,9 +32,9 @@ In this mode, your dog will **follow you *closely***, and will **attack any mob 
 ### Tactical (T)
 In this mode, your dog will **follow you** but will not attack anything unless you use the [Whistle <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/6bd6b740-d5fb-421f-9d3d-28dab4a55efc">]() to attack the entity you **`Right click`** **with the item in hand.**
 ### Incapacitated (I)
-Check out [Immortal Dogs]() for more information.
+Check out [Immortal Dogs](https://github.com/DashieDev/DoggyTalentsNext/wiki/Immortal-Dogs) for more information.
 - In this mode, your dog's health will be fixed at 1/2 of a heart (1 HP) and will not reach 0, preventing the dog from dying.
-- In this mode, your dog will be visually injured and it **will not attack nor will let you interact with it** (except sitting down).
+- In this mode, your dog will be visually injured and it **will not attack nor will let you interact with it** (except when sitting down).
 - To force the dog to exit the mode at full health, feed it a Cake or a Totem of Undying. 
 - This mode can be turned off in the configuration settings.
 

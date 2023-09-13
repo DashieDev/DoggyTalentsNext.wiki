@@ -11,8 +11,7 @@
 |---|---|
 |Cape <br>+ Paper<br>+ Red Dye<br>+ Blue Dye<br>+ Light Gray Dye<br>+ White Dye<br>+ Leather Pants<br>+ Leather Boots|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e8892ef9-8729-4d41-9266-0e1def0e1ef3" width=75% height=75%>
 ## Usage
-- **`Right click`** on your dog to quickly equip the item or use the Style tab within the [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu).
-
+- **`Right click`** on your dog to quickly equip the item or use the **Style tab** within the [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu#style).
 ## Trivia
 - It was introduced in DTN 1.12.0.
 - This item + skin is a direct reference to **Legoshi** and **Jack** - characters in **Beastars** ~~an anime that DashieDev really likes, especially Legoshi.~~

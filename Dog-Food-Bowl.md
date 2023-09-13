@@ -5,6 +5,8 @@
 
 <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/b4b94495-d5d5-4004-adfd-50abc3a8eb7b">
 
+It can also be used as an anchor for [Wandering Mode](https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats#wandering-w).
+
 ## Obtaining
 ### Crafting
 |Ingredients|Recipe|

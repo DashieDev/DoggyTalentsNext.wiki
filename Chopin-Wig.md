@@ -12,8 +12,7 @@
 |---|---|
 |Strings|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/13791d49-b0f6-4e11-a8cb-f27e8806b38f" width=75% height=75%>
 ## Usage
-- **`Right click`** on your dog to quickly equip the item or use the Style tab within the [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu).
-
+- **`Right click`** on your dog to quickly equip the item or use the **Style tab** within the [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu#style).
 ## Trivia
 - It was introduced in DTN 1.11.0.
 - It was modeled after Frédéric Chopin - a Polish composer and virtuoso pianist ~~whose work DashieDev is obsessed with~~.

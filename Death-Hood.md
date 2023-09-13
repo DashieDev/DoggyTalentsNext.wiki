@@ -11,8 +11,7 @@
 |---|---|
 |Cape <br>+ Soul Torch<br>+ Coal<br>+ Nether Wart|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f5e6db67-5a1b-4578-96e8-4436e3764d1d" width=75% height=75%>
 ## Usage
-- **`Right click`** on your dog to quickly equip the item or use the Style tab.
-
+- **`Right click`** on your dog to quickly equip the item or use the **Style tab** within the [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu#style).
 ## Trivia
 - It was introduced in DTN 1.11.0.
 - This item + skin is a direct reference to **Death**, also known as the Wolf - the overarching antagonist of DreamWorks' 43rd full-length animated film **Puss in Boots: The Last Wish**.

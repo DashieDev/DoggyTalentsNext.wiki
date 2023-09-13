@@ -12,7 +12,7 @@
 |---|---|
 |Strings <br>+ Bone|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8a27b8eb-eb9a-4db4-a77c-f9467a9a5568" width=75% height=75%>
 ## Usage
-- **`Right click`** on your dog to quickly equip the item or use the Style tab.
+- **`Right click`** on your dog to quickly equip the item or use the **Style tab** within the [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu#style).
 
 ## Trivia
 - It was introduced to DTN 1.15.0.

@@ -12,7 +12,7 @@
 |---|---|
 |Leather <br>+ Wool|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/50c3b2a2-4e33-4f6c-933c-bf3f52cbf7ed" width=75% height=75%>
 ## Usage
-- **`Right click`** on your dog to quickly equip the item or use the Style tab.
+- **`Right click`** on your dog to quickly equip the item or use the **Style tab** within the [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu#style).
 
 ## Trivia
 It was added in the original Doggy Talents.

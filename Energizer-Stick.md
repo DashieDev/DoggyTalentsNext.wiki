@@ -21,6 +21,6 @@
 |While giving it to your good boy, make sure he's sitting, because the "sugar rush" might put him in danger.|
 
 # Trivia
-- It was originally called [Chew Stick <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/be90c1db-9ac4-4003-9dae-fb74b70ff64c">]().
+- It was originally called [Chew Stick <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/be90c1db-9ac4-4003-9dae-fb74b70ff64c">](https://github.com/DashieDev/DoggyTalentsNext/wiki/Canine-Tracker).
 - **Tip:** 
 >  While in sticky situations, if you have yourself a [Wolf Mount]() nearby, use an **Energizer Stick** to quickly escape! Make sure you ride on him first!

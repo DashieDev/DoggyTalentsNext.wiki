@@ -53,7 +53,7 @@ By combining the respective dye for each orb color.
 |---|---|
 |Respective Dye <br>+ Empty Locator Orb|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/03983e5f-0972-4758-a9ce-996181116067" width=75% height=75%>
 ## Usage
-- **`Right click`** on your dog to quickly equip the item or use the Style tab within the [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu).
+- **`Right click`** on your dog to quickly equip the item or use the **Style tab** within the [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu#style).
 
 ## Trivia
 - It was introduced in DTN 1.16.0.

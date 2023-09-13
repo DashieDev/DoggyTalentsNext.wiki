@@ -10,7 +10,7 @@
 |---|---|
 |String <br>+ Black Wool<br> + White Wool|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/957776f5-8aeb-45bb-a123-e6330b7a303d" width=75% height=75%>
 ## Usage
-- **`Right click`** on your dog to quickly equip the item or use the Style tab.
+- **`Right click`** on your dog to quickly equip the item or use the **Style tab** within the [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu#style).
 
 ## Trivia
 It was added in the original Doggy Talents.
