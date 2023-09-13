@@ -75,17 +75,17 @@ Right-click the Dog anytime with the item in either hand and the GUI will open. 
 - [Leveling Systems](https://github.com/DashieDev/DoggyTalentsNext/wiki/Leveling-Systems)
 - [Commands](https://github.com/DashieDev/DoggyTalentsNext/wiki/Commands)
 <detail>
-- <summary>[Items](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items)</summary>
-- <br>
-  - [Blocks](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#blocks)
-  - [Throwable](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#throwable)
-  - [Treats](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#treats)
-  - [Utilities](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#utilities)
-  - [Artifacts](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#artifacts)
-  - [Combat](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#combat)
-  - [Food](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#food)
-  - [Customization](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#customization)
-  - [Discs](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs)
+<summary>[Items](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items)</summary>
+<br>
+[Blocks](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#blocks)
+[Throwable](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#throwable)
+[Treats](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#treats)
+[Utilities](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#utilities)
+[Artifacts](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#artifacts)
+[Combat](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#combat)
+[Food](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#food)
+[Customization](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#customization)
+[Discs](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs)
 </detail>
 - [Talents](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents)
   - [Black Pelt](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#black-pelt)
