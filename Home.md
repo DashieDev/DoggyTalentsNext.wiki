@@ -117,3 +117,9 @@ Right-click the Dog anytime with the item in either hand and the GUI will open. 
 Need more assistance?
 
 [![DiscordBanner](https://github.com/DashieDev/DoggyTalentsNext/assets/61554666/6536cb95-8f02-4cce-b440-212b6b6baea9)](https://discord.gg/VnSkMufZEc)
+
+<details>
+<summary>How do I dropdown?</summary>
+<br>
+This is how you dropdown.
+</details>
