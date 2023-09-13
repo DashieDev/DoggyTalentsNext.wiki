@@ -30,6 +30,7 @@ It has been replaced by the [Magnifying Bone <img src="https://github.com/Dashie
   - *Crafting recipe*
 
     ![big_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e41691aa-1e4c-47ee-b11c-8abd25e2eb91)
+    
     *Big Bone*
     
     *Tiny Bone not found x.x*
