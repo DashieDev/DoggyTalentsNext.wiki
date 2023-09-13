@@ -10,8 +10,8 @@
     - [Food](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#food)
     - [Customization](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#customization)
     - [Discs](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs)
-    - [Creative Exclusive](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#creative-exclusive)
-    - [Removed/Legacy Items](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#removedlegacy)
+    - [[Creative Exclusive]]
+    - [[Removed/Legacy Items]]
 - [[Talents]]
     - [Black Pelt](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#black-pelt)
     - [Guard Dog](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#guard-dog)
