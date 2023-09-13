@@ -76,6 +76,7 @@ Useful things to know when starting the game:
   <summary>
   <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats">Basic Core Stats</a> (Mode/Hunger/Genders)
   </summary> 
+  <br>
 <ul>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats#mode">Mode</a></li>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats#hunger">Hunger</a></li>
@@ -87,7 +88,8 @@ Useful things to know when starting the game:
 <details>
   <summary>
   <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Items">Items</a>
-  </summary> 
+  </summary>
+  <br> 
 <ul>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#blocks">Blocks</a></li>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#throwable">Throwable</a></li>
