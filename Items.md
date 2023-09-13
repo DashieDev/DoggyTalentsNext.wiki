@@ -32,16 +32,17 @@ Documentations for all of the items currently in the mod.
 ## Combat
 - Suspicious-looking Sickle (in-dev)
 - Samurai Armor (in-dev)
+- Bonk Bat (in-dev)
 ## Food
 - [Egg Sandwich](https://github.com/DashieDev/DoggyTalentsNext/wiki/Egg-Sandwich) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a967401a-d6a4-4879-91b9-e58d7c4a0c4c" width=16px height=16px>
 ## Customization
-### Dyeable
+#### Dyeable
 - [Wool Collar](https://github.com/DashieDev/DoggyTalentsNext/wiki/Wool-Collar) ![wool_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/94c190e6-2988-41fe-94e7-28a8ad4403ff)
 - [Cape](https://github.com/DashieDev/DoggyTalentsNext/wiki/Cape) ![cape_coloured](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/b91fda07-cfa0-4d61-98a6-4a7af6334ed5)
 - [Bowtie](https://github.com/DashieDev/DoggyTalentsNext/wiki/Bowtie)  ![bowtie](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/990ce2c0-4000-4631-9c5a-8fc08761652e)
 - [Chopin Wig](https://github.com/DashieDev/DoggyTalentsNext/wiki/Chopin-Wig) ![wig](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/bdccc087-aac3-46ed-ad2c-796d09831ddd)
 - [Bach Wig](https://github.com/DashieDev/DoggyTalentsNext/wiki/Bach-Wig) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e5e6114b-65de-4374-9871-7796c3923ba2" width=16px height=16px>
-### Non-dyeable
+#### Non-dyeable
 - [Spotted Collar](https://github.com/DashieDev/DoggyTalentsNext/wiki/Spotted-Collar) ![spotted_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/de0d28cb-07f1-4968-be05-b5c56fe7e68c)
 - [Multicolored Collar](https://github.com/DashieDev/DoggyTalentsNext/wiki/Multicolored-Collar) ![multicoloured_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/0220c3ed-b7f1-4154-8663-92244fb5458e)
 - [Tartan Cape](https://github.com/DashieDev/DoggyTalentsNext/wiki/Tartan-Cape) ![cape](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/99ee3e3d-4e99-4088-b19c-e0b2626895e7)
@@ -55,22 +56,22 @@ Documentations for all of the items currently in the mod.
 - [Beastars's Female Uniform](https://github.com/DashieDev/DoggyTalentsNext/wiki/Beastars's-Female-Uniform) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/7bb9ec5c-ddb2-4d9f-910d-b76e0da54a3e" width=16px height=16px>
 
 - [Beastars's Male Uniform](https://github.com/DashieDev/DoggyTalentsNext/wiki/Beastars's-Male-Uniform) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f6733426-3ba6-44b6-bc5b-88f331845a91" width=16px height=16px>
-### Others
+#### Others
 - [Magnifying Bone](https://github.com/DashieDev/DoggyTalentsNext/wiki/MAgnifying-Bone) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1920c1b1-2a79-4249-a1e3-34318e2a93f4" width=16px height=16px>
 - [Shrinking Mallet](https://github.com/DashieDev/DoggyTalentsNext/wiki/Shrinking-Mallet) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8e8e2cc5-a402-460c-b083-42f9a44a4bd8" width=16px height=16px>
 ## Discs
-### Bach
+#### Bach
 - [J.S Bach - Art Of Fugue: Contrapunctus XI [BWV 1080] [Kimiko Ishizaka]](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs#bach) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/61554666/27610704-5c59-4de4-abfe-640e875edb8c" width=23px height=23px>
 - [J.S Bach - WTC I: Fugue in C# Minor [BWV 849] [Kimiko Ishizaka]](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs#bach) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/61554666/e1da62b7-2314-4e52-a3a4-cc26647f297f" width=23px height=23px>
-### Chopin
+#### Chopin
 - [F. Chopin - Valse Du Petit Chien - (Placeholder recording)](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs#chopin) <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e67f5fb0-7765-4518-a12e-424ea97857cd" width=23px height=23px>
-### Okami
+#### Okami
 - [Okami - "Ryoshima Coast" [Arr. DashieDev for Organ]](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs#okami) <img src="https://github.com/DashieDev/DoggyTalentsNext/blob/1.19.2-master/src/main/resources/assets/doggytalents/textures/item/disc_okami_ryoshima_coast_arr.png?raw=true" width=20px height=20px>
 ## Creative exclusive
-- [Creative Collar](https://github.com/DashieDev/DoggyTalentsNext/wiki/Creative-Collar) ![creative_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/2df7a71b-0ece-45f5-9c60-f342521a745f)
-- [Creative Canine Tracker](https://github.com/DashieDev/DoggyTalentsNext/wiki/Creative-Canine-Tracker) ![creativek9tracker](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f66a73a3-c952-4540-8fa3-997c6fba240b)
+- [Creative Collar](https://github.com/DashieDev/DoggyTalentsNext/wiki/Creative-Exclusive#creative-collar) ![creative_collar](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/2df7a71b-0ece-45f5-9c60-f342521a745f)
+- [Creative Canine Tracker](https://github.com/DashieDev/DoggyTalentsNext/wiki/Creative-Exclusive#creative-canine-tracker) ![creativek9tracker](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f66a73a3-c952-4540-8fa3-997c6fba240b)
 
-## [Removed/Legacy](https://github.com/DashieDev/DoggyTalentsNext/wiki/Removed-Legacy)
+## Removed/Legacy
 - [Collar Shears](https://github.com/DashieDev/DoggyTalentsNext/wiki/Removed-Legacy#collar-shear) ![collar_shears](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8fc76590-968b-4502-9939-85cc15b4cffb)
 - [Big Bone](https://github.com/DashieDev/DoggyTalentsNext/wiki/Removed-Legacy#bigtiny-bone-) ![big_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/66799b22-4fe4-471f-b82a-347225394297)
 - [Tiny Bone](https://github.com/DashieDev/DoggyTalentsNext/wiki/Removed-Legacy#bigtiny-bone-) ![tiny_bone](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1d7ebeb7-535f-45e9-9f3e-164863fe3c94)
