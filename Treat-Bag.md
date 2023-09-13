@@ -11,7 +11,7 @@
 |---|---|
 |Energizer Stick <br>+ Leather|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/eada08db-1414-4dd5-a17f-53fea050c50e">|
 ## Usage
-- **`Right click`** on your dog to use the item.
+- **`Right click`** on use the item.
 ![2023-07-28_23 10 23](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/b306d7db-654d-4a3c-bd2d-7ec4d10af5b9)
 # Trivia
 - It was added to the original Doggy Talents.

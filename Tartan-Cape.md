@@ -1,7 +1,7 @@
 # Tartan Cape <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/99ee3e3d-4e99-4088-b19c-e0b2626895e7" width=30px height=30px>
-*ID: **`doggytalents:cape`***
+*ID: **`doggytalents:tantan_cape`***
 
-**Tartan Cape** is a non-dyable equipable that makes your dog looks nice. 
+**Tartan Cape** is a non-dyable equipable that makes your dog look nice. 
 
 ![2023-07-30_21 07 43](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/7d011578-a558-4594-a11e-549c2658a471)
 

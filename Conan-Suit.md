@@ -11,8 +11,7 @@
 |---|---|
 |Bowtie <br>+ Paper<br>+ Blue Dye<br>+ Yellow Dye<br>+ White Dye<br>+ Red Dye<br>+ Leather Boots<br>+ Guard Suit|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/25678707-81cd-41ca-b053-a999a12603c4" width=75% height=75%>
 ## Usage
-- **`Right click`** on your dog to quickly equip the item or use the Style tab.
-
+- **`Right click`** on your dog to quickly equip the item or use the Style tab within the [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu).
 ## Trivia
 - It was introduced in DTN 1.12.0.
 - A direct reference to **Shinichi Kudo/Edogawa Conan** from the manga series **Case Closed**, also known as **Detective Conan**.

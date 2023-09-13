@@ -1,4 +1,4 @@
-"*Ever feel like being a conductor about to conduct an orchestra for a Piano Concerto when you are teaming up with your dogs?* 
+> "*Ever feel like being a conductor about to conduct an orchestra for a Piano Concerto when you are teaming up with your dogs?* 
 
 *But wait, where is the doggy orchestra?* 
 
@@ -21,7 +21,8 @@ This item is **fire/lava proof**.
 |Bone <br>+ Netherite Ingot<br>+ Shulker Shell<br>+ End Crystal|<img src="https://github.com/DashieDev/DoggyTalentsNext/blob/1.19.2-master$wiki/images/Crafting/conducting_bone.png?raw=true">|
 ## Usage
 - **```Right Click```** with the item in the main hand, and a GUI will open. Choose the conducting action between **```To Bed```** or **```To Self```** (*which is **```To Self```** by default*). 
-- Additionally, you can **hold `Shift`** right before using the item to make the button goes to **```To Bed```** immediately upon opening. Use the arrow keys to select the dog you want to conduct, you can also **type to search** and finally **`Enter`** to conduct. 
+- Additionally, you can **hold `Shift`** right before using the item to make the button go to **```To Bed```** immediately upon opening. Use the arrow keys to select the dog you want to conduct. 
+- You can also **type to search** and finally **`Enter`** to conduct. 
 
     ![2023-07-30_14 33 37](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/dea521a8-f1f7-4d1b-a588-f5981d91c871)
 
