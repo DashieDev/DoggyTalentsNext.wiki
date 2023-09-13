@@ -74,7 +74,9 @@ Right-click the Dog anytime with the item in either hand and the GUI will open. 
 - [Basic Core Stats](https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats) (Mode/Hunger/Gender)
 - [Leveling Systems](https://github.com/DashieDev/DoggyTalentsNext/wiki/Leveling-Systems)
 - [Commands](https://github.com/DashieDev/DoggyTalentsNext/wiki/Commands)
-- [Items](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items)
+<detail>
+- <summary>[Items](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items)</summary>
+- <br>
   - [Blocks](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#blocks)
   - [Throwable](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#throwable)
   - [Treats](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#treats)
@@ -84,6 +86,7 @@ Right-click the Dog anytime with the item in either hand and the GUI will open. 
   - [Food](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#food)
   - [Customization](https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#customization)
   - [Discs](https://github.com/DashieDev/DoggyTalentsNext/wiki/Discs)
+</detail>
 - [Talents](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents)
   - [Black Pelt](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#black-pelt)
   - [Guard Dog](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents#guard-dog)
