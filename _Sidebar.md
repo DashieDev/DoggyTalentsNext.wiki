@@ -4,7 +4,6 @@
   <summary>
   <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu">Dog Menu</a>
   </summary> 
-  <br>
 <ul>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/ItemsDog-Menu#home-tab">Home</a></li>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu#talents-tab">Talents</a></li>
@@ -15,7 +14,6 @@
   <summary>
   <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Items">Items</a>
   </summary>
-  <br> 
 <ul>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#blocks">Blocks</a></li>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Items#throwable">Throwable</a></li>
