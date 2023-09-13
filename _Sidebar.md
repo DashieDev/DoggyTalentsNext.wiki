@@ -84,3 +84,4 @@
   <summary>
   For Developers and Creators (WIP)
   </summary> 
+</details> 

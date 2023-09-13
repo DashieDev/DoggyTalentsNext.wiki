@@ -1,3 +1,5 @@
+# **Table of Contents**
+
 <details>
   <summary>
   <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu">Dog Menu</a>
@@ -64,7 +66,7 @@
 
 <details>
   <summary>
-  <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Behavior">Behavior</a>
+  <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Behaviors">Behaviors</a>
   </summary> 
   <br>
 <ul>
@@ -81,4 +83,8 @@
 <details>
   <summary>
   For Developers and Creators (WIP)
-  </summary> 
+  </summary>
+</details> 
+
+-------
+> *Ah...Amaterasu. Origin of all that is good and mother to us all.  - Okami*

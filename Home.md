@@ -70,8 +70,7 @@ Right-click the Dog anytime with the item in either hand and the GUI will open. 
 
 ...See more in [Behaviors](https://github.com/DashieDev/DoggyTalentsNext/wiki/Behaviors)
 
-## Table of Contents:
-Useful things to know when starting the game:
+### Useful things to know before starting the game:
   <details open>
   <summary>
   <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats">Basic Core Stats</a> (Mode/Hunger/Genders)
@@ -83,8 +82,17 @@ Useful things to know when starting the game:
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats#genders">Genders</a></li>
   </details>
   
-- [Leveling Systems](https://github.com/DashieDev/DoggyTalentsNext/wiki/Leveling-Systems) 
-- [Commands](https://github.com/DashieDev/DoggyTalentsNext/wiki/Commands)
+<details>
+  <summary>
+  <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Behavior">Behaviors</a>
+  </summary> 
+  <br>
+<ul>
+  <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Leveling-Systems">Leveling Systems
+</a></li>
+  <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Commands">Commands</a></li>
+  <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Immortal-Dogs">Immortal Dogs</a></li>
+</details>
 <details>
   <summary>
   <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Items">Items</a>
