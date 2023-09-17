@@ -71,6 +71,8 @@
   <br>
 <ul>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/AI-Improvements">AI Improvements</a></li>
+  <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Configuration">Configuration
+</a></li>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Animation">Animation</a></li>
   <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Basic-Core-Stats">Basic Core Stats
 </a></li>
