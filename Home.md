@@ -1,5 +1,5 @@
 # Welcome to the Doggy Talents Next Official Wiki!
-![doggy_talents_background](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/176456ea-6c31-4c63-a74a-a5d9c4ef4e6c)
+![doggy_talents_background](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8da709e4-e1fc-4bb2-a3f8-838eb213b3f3)
 *"Maybe he was trying to set an example by showing you how anyone, even a dog could have an adventure." - Issun, Ōkami (2006).*
 
 ## 🦴 What this mod is about
