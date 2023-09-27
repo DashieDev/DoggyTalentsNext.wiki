@@ -15,6 +15,7 @@
 ![artifactquip](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/ceb46519-f86c-4193-8f40-0568d5250f14)
 ## Trivia
 - The item is a reference to a Japanese Mythology - Hagoromo (羽衣 - The Feather Mantle) [^1]
+- The Mantle's color was originally Pink.
 - It was introduced in DTN 1.15.0.
 
 [^1]:https://en.wikipedia.org/wiki/Hagoromo_(play)

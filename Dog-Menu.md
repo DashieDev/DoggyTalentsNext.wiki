@@ -26,7 +26,7 @@ Here you can change your dog's name. Enter the new name in the black text box th
 - **Friendly Fire :** If set to **`true`**, you'll be able to hurt your dog. ~~(seriously why tho?)~~
 - **Obey Others :** If set to **`true`**
   - Let other players interact with your doggo.
-  - Needed for [Amnesia Bone <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1dbf186e-7790-42ab-9823-3024021147ba" width=16px height=16px>]()
+  - Needed for [Amnesia Bone <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1dbf186e-7790-42ab-9823-3024021147ba" width=16px height=16px>](https://github.com/DashieDev/DoggyTalentsNext/wiki/Amnesia-Bone)
 - **Regard Team Players:** If set to **`true`**, this dog will be able to support other players with the same team as yours.
 - **Force Sit:** Prevent some actions that may cause the dog to stand up. Ex: Greet, Extinguish burning.
 - **Cross-Origin Teleport:** If set to **`true`**, this dog will automatically teleport to you whenever you switch dimensions or distant teleporting.

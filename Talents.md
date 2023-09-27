@@ -160,8 +160,12 @@ Allows you to ride your dog under the water and help it breathes longer underwat
 
 Mastering allows the rider to see easily underwater.
 ____________________________________________________________________________________________________________________________________
-## ~~Doggy Torch *(upcoming balance fix)*~~
-Allows your dog put a torch when the light level is down, at the cost of one torch of his inventory. To give it torches you can drop some 
+## Doggy Torch
+Allows your dog put a torch when the light level is down, at the cost of one torch of his inventory. 
+
+![doggytorchtalent](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/850ccec9-6ed4-408c-9a30-d346dde614f5)
+
+To give it torches you can drop some 
 nearby and it will pick it up. At level 5 he doesn't need torches in his inventory anymore.
 ____________________________________________________________________________________________________________________________________
 ## Doggy Armor
@@ -184,10 +188,19 @@ You can either use a water bucket on the dog to refill or the dog will automatic
 
 You can check the amount of water left by using any bucket on the dog while holding shift.
 ____________________________________________________________________________________________________________________________________
-## Doggy Tools **(NEW!!!)** *(visual update soon)*
-Allows your dog to utilize tools to lend you a paw! Tools can be added to the dog's toolbar which can be accessed by right-clicking your dog with any variants of the pickaxe. The higher the level, the bigger the toolbar's capacity. For example, with a hoe inside the toolbar, they will help their owner farm/harvest crops. When attacking, dogs with any weapon in their toolbar will find the nearest weapon from the left and equip it.
+## Doggy Tools
+Allows your dog to utilize tools to lend you a paw! Tools can be added to the dog's toolbar which can be accessed by right-clicking your dog with any variants of the pickaxe. The higher the level, the bigger the toolbar's capacity. 
+
+For example, with a hoe inside the toolbar, they will help their owner farm/harvest crops. 
+
+![DoggyTools_2](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/fb0bfe14-30c9-4197-90f1-d975f027b58e)
+
+When attacking, dogs with any weapon in their toolbar will find the nearest weapon from the left and equip it.
+
+![DoggyTools_1](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/0237a925-a354-4167-a34c-246a58d9a843)
+
 ____________________________________________________________________________________________________________________________________
-## Shock Absorber **(NEW!!!)** *(visual update soon)*
+## Shock Absorber *(visual update soon)*
 Increase your dog's knockback resistance.
 Mastering this grants the dog immunity to knockback.
 ____________________________________________________________________________________________________________________________________

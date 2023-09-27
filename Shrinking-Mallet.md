@@ -3,10 +3,11 @@
 
 **Shrinking Mallet** is a non-consumable item that decreases your dog's size.
 
-It can be used 10 times and can be enchanted with Unbreaking and Mending.
+It can be used **10 times** and can be enchanted with Unbreaking and Mending.
 
 ![2023-07-31_16 06 42](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/ce790f97-03b3-4c11-a7e2-5ca6de3e9f90)
 
+If used 4 times on a normal-sized doggo, it'll turn into a puppy.
 ## Obtaining
 ### Crafting
 |Ingredients|Recipe|
