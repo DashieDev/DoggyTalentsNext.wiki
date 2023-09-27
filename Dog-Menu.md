@@ -47,7 +47,7 @@ At the bottom of the GUI, you'll have the tabs: Home (which you're currently on)
 
 ![2023-08-03_12 00 11](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e07c0ec8-fb10-4ee0-ae27-62993887f362)
 
-This is the core feature of the mod. At this tab, you can train your dogs to do all sorts of different things. See more on [Talents]().
+This is the core feature of the mod. At this tab, you can train your dogs to do all sorts of different things. See more on [Talents](https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents).
 
 # Style
 - Accessories: Here you can modify the dog's accessories.  
