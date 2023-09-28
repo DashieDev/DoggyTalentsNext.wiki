@@ -1,4 +1,6 @@
-# Locator Orbs <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/984b6574-ce42-4520-813a-95545eea55a6" width=30px height=30px>
+# Locator Orbs 
+
+**Locator Orbs** are equippable accessory items that track your dog's location.
 
 Here are the documented orbs:
 
