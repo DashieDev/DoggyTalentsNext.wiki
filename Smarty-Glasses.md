@@ -6,9 +6,9 @@
 ![2023-07-20_16 16 50](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/73d3177d-d221-477b-8243-0206a36ad2f3)
 ## Obtaining
 ### Crafting
-|Ingredients|Recipe|
+|Ingredients|Recipe *(shapeless)*|
 |---|---|
-|Stick <br>+ Glass Pane|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e0a5168b-faa4-4a8c-bdc7-2676d4cf604a" width=75% height=75%>
+|Dog Sunglasses <br>+ Redstone Dust|<img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/124db662-e0b4-4308-9abf-62ca1088b758" width=75% height=75%>
 ## Usage
 - **`Right click`** on your dog to quickly equip the item or use the **Style tab** within the [Dog Menu](https://github.com/DashieDev/DoggyTalentsNext/wiki/Dog-Menu#style).
 
