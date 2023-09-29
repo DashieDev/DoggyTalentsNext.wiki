@@ -20,7 +20,7 @@ https://drive.google.com/file/d/10Qzf4FimrNXGG8qFBK7c71XyfOUuRWvp/view?usp=shari
 ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/46ac7dbb-f51f-4686-b929-72baa89bcc99)
 > *You'll be greeted with this interface.*
 
-- **Step 2:** **Copy** the "root" group from **DDM$** to your model, then **paste** it as the **outermost group**.
+- **Step 2:** **Copy** the "root" group from **DDM** to your model, then **paste** it as the **outermost group**.
 
 ![ezgif com-video-to-gif](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/ad8f7c21-b739-43af-b128-b1ee46ebd845)
 
