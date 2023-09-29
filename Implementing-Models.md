@@ -25,6 +25,7 @@ https://drive.google.com/file/d/10Qzf4FimrNXGG8qFBK7c71XyfOUuRWvp/view?usp=shari
 ![ezgif com-video-to-gif](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/ad8f7c21-b739-43af-b128-b1ee46ebd845)
 
 **The root consist of:**
+
 ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e4d0ab68-948c-4570-bd53-ca0d9aae8654)
 
 - **Step 3.1:** **Locate** the parent group (or cubes) corresponding for each parts listed above.
@@ -43,16 +44,17 @@ https://drive.google.com/file/d/10Qzf4FimrNXGG8qFBK7c71XyfOUuRWvp/view?usp=shari
 
 ![ezgif com-video-to-gif (1)](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/532839e2-3317-4f75-b0f7-5a68c5f4f079)
 
-*Keep in mind that you have to match the parts **exactly the same** as your old model.*
+> *Keep in mind that you have to match the parts **exactly the same** as your old model.*
   
-**Everything** belongs to the **head** group *(including right/left_ear)* should be inside of the **real_head** group.
- ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/c47b2b16-8170-4ff8-b079-9e224c3be5ad)
+- **Everything** belongs to the **head** group *(including right/left_ear)* should be inside of the **real_head** group.
+    
+    ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/c47b2b16-8170-4ff8-b079-9e224c3be5ad)
 
-***Tip:** You can Select and **`Ctrl+D`** to duplicate the cubes, then **`Transform -> Flip X`** for faster  and more accurate symmetry.*
+- ***Tip:** You can Select and **`Ctrl+D`** to duplicate the cubes, then **`Transform -> Flip X`** for faster  and more accurate symmetry.*
 
-![ezgif com-video-to-gif (2)](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/96197522-8327-4733-a7ba-54547d1eff7c)
+    ![ezgif com-video-to-gif (2)](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/96197522-8327-4733-a7ba-54547d1eff7c)
 
-*Make sure you **set the pivot** and **delete the opposite group** before duping the cubes!*
+> *Make sure you **set the pivot** and **delete the opposite group** before duping the cubes!*
 
 
 - **Step 4.3:** Finally the tail, you have to make the **tail rotation into 0**, which means it points down directly to the ground.
@@ -99,33 +101,36 @@ the **x value has + or - of the same number**.
 ## 3. Testing the animations
 - **Step 1:** **Locate** the **Animate** tab
   
- ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/aa8c27da-37c9-4203-95c0-a444fed63bf4)
+    ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/aa8c27da-37c9-4203-95c0-a444fed63bf4)
+
 *if you don't see the Animate tab, try converting the model to Modded Entity.*
 
 - **Step 2:** One by one, **Copy and Paste** each animations from DGDM to your current model.
 
-![ezgif com-video-to-gif (4)](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/57e0c3d4-9f7c-49d0-80af-8469906a4bb7)
+    ![ezgif com-video-to-gif (4)](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/57e0c3d4-9f7c-49d0-80af-8469906a4bb7)
 
 **Step 3:** **Test** for abnormalities *(eg. head getting detached :skull:, leg poking through body, tail go weird...).*
 
-*Note: some animations (sit, tail_chase,...) need the **tail to be rotated to some degree** (preferably x = -110) to make it look good. **After that revert it back to x=0.***
+> *Note: some animations (sit, tail_chase,...) need the **tail to be rotated to some degree** (preferably x = -110) to make it look good. **After that revert it back to x=0.***
 
-If it happens go back to **Edit** and **fix the pivots**, try to tinker with the pivot values and see if it's getting better or not *(I have no clear way to explain this, sorry x.x)*. 
+**If it happens** go back to **Edit** and **fix the pivots**, try to **tinker with the pivot values** and see if it's getting better or not *(I have no clear way to explain this, sorry x.x)*. 
 
 ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/72679d2b-b26e-4779-bfbd-0f64b8da28cb)
 
 *For example, in this case the hind legs are poking too deep underground*
 - ***Solution:** Move the y-pivot up by 2.*
-![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/0868bc8b-eb38-47af-950c-7c730f23e34f)
+  
+    ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/0868bc8b-eb38-47af-950c-7c730f23e34f)
 
 
-***The last resort*** is to move the cubes, 
+***The last resort*** is to move the cubes,
+
 ...and the ***last last LAST*** is to use scale.
 
-***Tip:** You can add connecting cubes but **make sure you know what you're doing.***
+> ***Tip:** You can add connecting cubes but **make sure you know what you're doing.***
 
 ## 4. Finalizing.
-After all of the animations look decent or "acceptable":
+After all of the animations look **decent or "acceptable"**:
 
 - **Step 1:** Right-click the "root" group then **Resolve the "root"** *(the animation no longer works after this so you can save your de-rooted files from here and discard it later).*
   
