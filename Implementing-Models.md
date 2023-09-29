@@ -150,11 +150,11 @@ After all of the animations look **decent or "acceptable"**:
 
 - **Step 5:** **Rinse and Repeat!**
 
-<font size="4">
-+ I hope you find this guide helpful, feel free to ask any questions during the process of conversion (or maybe later on, i don't mind xD).
-</font>
-
-Next time if you're planning to work on a new dog model. Use the **DefaultDogModel.bbmodel** as a template to make it easier for us!
+-------
+I hope you find this guide helpful, feel free to ask any questions during the process of conversion (or maybe later on, i don't mind xD).
 
 
-<font size="8">**Good luck!!! がんばってね〜！(⁠｡⁠•̀⁠ᴗ⁠-⁠)⁠✧**</font>
+- Next time if you're planning to work on a new dog model. Use the **DefaultDogModel.bbmodel** as a template to make it easier for us!
+
+------
+**Good luck!!! がんばってね〜！(⁠｡⁠•̀⁠ᴗ⁠-⁠)⁠✧**
