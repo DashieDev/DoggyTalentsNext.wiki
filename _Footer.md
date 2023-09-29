@@ -84,9 +84,13 @@
 </details>
 <details>
   <summary>
-  For Developers and Creators (WIP)
+  <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/For-Developers-And-Creators">For Developers and Creators</a>
   </summary>
-</details> 
+  <br> 
+<ul>
+  <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Implementing-Models">Implementing Models</a></li>
+</ul>
+</details>
 
 -------
-> *Ah...Amaterasu. Origin of all that is good and mother to us all.  - Okami*
+***Ah...Amaterasu. Origin of all that is good and mother to us all.  - Okami***

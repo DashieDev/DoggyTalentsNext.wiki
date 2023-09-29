@@ -84,6 +84,10 @@
 </details>
 <details>
   <summary>
-  For Developers and Creators (WIP)
-  </summary> 
+  <a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/For-Developers-And-Creators">For Developers and Creators</a>
+  </summary>
+  <br> 
+<ul>
+  <li><a href="https://github.com/DashieDev/DoggyTalentsNext/wiki/Implementing-Models">Implementing Models</a></li>
+</ul>
 </details> 
