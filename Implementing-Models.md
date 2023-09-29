@@ -158,3 +158,5 @@ I hope you find this guide helpful, feel free to ask any questions during the pr
 
 ------
 **Good luck!!! がんばってね〜！(⁠｡⁠•̀⁠ᴗ⁠-⁠)⁠✧**
+
+![basset hound](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e711905f-8d3a-4fc7-9c5e-45c15ee873c6)
