@@ -1,7 +1,7 @@
 # Shrinking Mallet <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8e8e2cc5-a402-460c-b083-42f9a44a4bd8" width=30px height=30px>
 *ID: **`doggytalents:shrinking_mallet`***
 
-**Shrinking Mallet** is a non-consumable item that decreases your dog's size.
+**Shrinking Mallet** is an item that decreases your dog's size.
 
 It can be used **10 times** and can be enchanted with Unbreaking and Mending.
 

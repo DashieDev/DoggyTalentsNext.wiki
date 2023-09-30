@@ -1,7 +1,7 @@
 # Magnifying Bone <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1920c1b1-2a79-4249-a1e3-34318e2a93f4" width=30px height=30px>
 *ID: **`doggytalents:magnifying_bone`***
 
-**Magnifying Bone** is a non-consumable item that increases your dog's size.
+**Magnifying Bone** is an item that increases your dog's size.
 
 It can be used 10 times and can be enchanted with Unbreaking and Mending.
 

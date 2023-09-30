@@ -1,7 +1,7 @@
 # Gender Bone <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1ae1f667-17f1-44a1-8179-220f7dccc682" width=30px height=30px>
-*ID: **`doggytalents:shrinking_mallet`***
+*ID: **`doggytalents:gender_bone`***
 
-**Gender Bone** is a non-consumable item that decreases your dog's size.
+**Gender Bone** is an item that changes your dogs biological mechanics.
 
 It can be used **10 times** and can be enchanted with **Unbreaking and Mending**.
 
@@ -16,4 +16,8 @@ It can be used **10 times** and can be enchanted with **Unbreaking and Mending**
 - **`Right click`** on your dog to use the item.
   
 ## Trivia
+- The item used to look like this.
+  
+    <img src="https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e4071d0e-f50f-4a6d-abcb-e729f00fb43c" width=40px height=40px>
+    
 - It was introduced in DTN 1.16.3.
