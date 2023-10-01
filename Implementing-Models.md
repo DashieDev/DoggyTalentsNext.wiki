@@ -2,7 +2,7 @@
 
 - ***Disclaimer:** 
 + This is tutorial is for models that has alterations to the vanilla models (eg. Adding/Removing cubes). For **re-texturing** only, it is not necessarily to do so.*
-+ The model featured in this tutorial is the Basset Hound from MrBlueYeti's BetterDogs project. Go check it out! 🥰
++ The model being featured in this tutorial is the Basset Hound from MrBlueYeti's BetterDogs project. Go check it out! 🥰
 -----------
 **Difficulty:** :bone::bone::bone:
 - **Required Software:** Blockbench.
