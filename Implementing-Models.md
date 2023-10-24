@@ -72,6 +72,7 @@ https://drive.google.com/file/d/10Qzf4FimrNXGG8qFBK7c71XyfOUuRWvp/view?usp=shari
 **Things to note for each pivot:**
 - **head:** usually the **center**.
   ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/a43e4ef5-92a5-4a97-ab16-548593990a74)
+- **real_head** must have the **same pivot values** as the **head**
 
 - **ears:**  between the **eyes and the corner of the head** OR at the **connecting point between the head and the ears**.
 
@@ -88,7 +89,7 @@ the **x value has + or - of the same number**.
  
   ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/09f79cdb-453a-45fc-b757-4c5ee3f7935e)
 
-- **body:**: move towards the mane from the **center** *(there might be change in y and z)*
+- **body**: move towards the mane from the **center** *(there might be change in y and z)*
   
   ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/45ed0303-f54d-4a0b-88d1-d004a2242caa)
 
@@ -99,6 +100,8 @@ the **x value has + or - of the same number**.
 - **tail:** usually at the **top tip center of the butt** *(you can try rotate the x-value to see if it's correct or not)*
   
   ![ezgif com-video-to-gif (3)](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/c9f128e8-2524-4cf1-a451-e3aca872b0a1)
+
+- **real_tail** must have the **same pivot values** as the **tail**
 
 ## 3. Testing the animations
 - **Step 1:** **Locate** the **Animate** tab
@@ -144,6 +147,7 @@ After all of the animations look **decent or "acceptable"**:
   - The tail's x-rotation should be 0.
   - the root has been resolved.
   - all of the items in the head group must belong to the real_head, same with the tail and real_tail...
+  - Pivots of real_head and head (tail and real_tail) are the same. 
   - ...
   
 - **Step 3:** **Send the .bbmodel file** alongside the **texture .png** file through our Discord server: https://discord.gg/neFTMseeaq
