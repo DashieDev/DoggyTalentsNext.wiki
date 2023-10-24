@@ -88,10 +88,11 @@ the **x value has + or - of the same number**.
 - **upper_body**: at the **center** *(there might be change in y and z)*
  
   ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/09f79cdb-453a-45fc-b757-4c5ee3f7935e)
-
+  - **upper_body** group must be -90
 - **body**: move towards the mane from the **center** *(there might be change in y and z)*
   
   ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/45ed0303-f54d-4a0b-88d1-d004a2242caa)
+  - **body** group must be -90
 
 - **legs:** usually at the **connecting point of the leg and the mane/body** *(there might be change in y and z)*
   ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/ada3caf6-d2d3-49a0-9a76-d6ae58fd70d1)
