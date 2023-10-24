@@ -1,4 +1,6 @@
-> To get started modding or working on the source code, a crucial part is to set up a good dev environment so that you can utilize its features and tools to better assist in the code. - DashieDev -
+> To get started modding or working on the source code, a crucial part is to set up a good dev environment so that you can utilize its features and tools to better assist in the code. 
+> 
+> **- DashieDev -**
 
 
 # How to setup your Dev-ing environment!
@@ -12,6 +14,8 @@
   - Need to have basic coding knowledge.
 ------------
 - First, download Forge (the recommended version): https://files.minecraftforge.net/net/minecraftforge/forge/
+
+  and other nescessary softwares.
 - Pick a folder which is your workspace folder (Right click the folder and Open with VSCode later) then place all of the content here.
   *Make sure your folder's name isn't containing special symbols*
 - Setting up VSC-Java environment: 
@@ -21,12 +25,13 @@
 
   ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/29d6c5ca-778a-45fb-a770-ad993821c053)
 
-- Download Java Development Kit (JDK): https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html
+- Download Java Development Kit (JDK): https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html (for Windows, it's recommended to install the MSI Installer)
+- Install Git: https://git-scm.com/downloads
 - Go to Terminal (Windows Powershell) and type `java --version`.
   
   ![jtr](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f4646c78-67c1-4da2-a969-1212069a84d5)
-
-- Extract all of the content of the JDK to a folder of your choice.
+ You should see Java has been installed on your PC.
+- Extract all of the content of the Forge MDK (Mod Development Kit) to a folder of your choice.
 - Open the folder with VSC.
   
   ![yiguf](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/880c7d9b-316f-4d1b-a673-88cb19bb02fa)
@@ -54,5 +59,12 @@
 
 - After this step, you should see Minecraft boots up. 
 ------------
-See more:
+I hope you find this guide helpful, feel free to ask any questions during the process (or maybe later on, i don't mind xD).
+
+**Good luck!!! がんばってね〜！(⁠｡⁠•̀⁠ᴗ⁠-⁠)⁠✧**
+
+![dt_dev_design](https://github.com/DashieDev/DoggyTalentsNext/blob/1.19.2-master$wiki/images/dt_p_d.png?raw=true)
+
+------------
+See more on Forge stuffs:
 https://docs.minecraftforge.net/en/1.20.x/
