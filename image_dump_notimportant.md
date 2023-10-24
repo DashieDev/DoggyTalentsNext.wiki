@@ -45,4 +45,12 @@ https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents
 ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/01bb6801-ecb8-4352-8e28-aa219bfabc65)
 ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e3e41cf9-9bca-4a36-a1b4-45aee2f52585)
 ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/1ca6badb-538b-4b12-a31d-4fa73c7421f5)
+![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/ea17fb55-0199-4b45-a5b3-faf69b710348)
+![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/6f8a15f3-4a9d-40d5-8820-de8e23877015)
+![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/18a0be03-2206-4f1f-9c33-1bdc618586f0)
+![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/7f484a92-404c-4fee-b0ed-9b03d8501ca3)
+![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/dee043e2-aac5-4c3a-b906-f47b5a7647ab)
+![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/c0987850-71aa-4e50-a8ad-dd8040345102)
+![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/64f78bc6-5891-47cc-916c-86b2a5284794)
 
+![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e383ef01-1c4f-4ae0-b894-7cbc36f95b8d)
