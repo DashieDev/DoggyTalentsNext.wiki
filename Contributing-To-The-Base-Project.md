@@ -1,6 +1,6 @@
 # How to Contribute to our beloved Doggy Talents Next!
 ----------- 
-**Difficulty:** :bone::bone::bone:
+**Difficulty:** :bone::bone::bone::bone:
 - **Required Software:**
   -  Visual Studio Code (free). https://code.visualstudio.com/download
   -  Github for Desktop (free). https://desktop.github.com/

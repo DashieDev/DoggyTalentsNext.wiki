@@ -5,9 +5,9 @@
 
 # How to setup your Dev-ing environment!
 -----------
-- *Disclaimer:* This tutorial is for starting a fresh mod project, if you want to contribute to DTN instead. [Click here!]()
+- *Disclaimer:* This tutorial is for starting a fresh mod project, if you want to contribute to DTN instead. [Click here!](https://github.com/DashieDev/DoggyTalentsNext/wiki/Contributing-To-The-Base-Project)
 ----------- 
-**Difficulty:** :bone::bone::bone:
+**Difficulty:** :bone::bone::bone::bone:
 - **Required Software:**
   -  Visual Studio Code (free). https://code.visualstudio.com/download
 - **Required Knowledge:**
