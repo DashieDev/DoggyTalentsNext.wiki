@@ -6,6 +6,6 @@ This is where you can find all of the necessary documentation to be assisted in 
 
 Depending on which group your intentions classify on, please proceed through the following
 
-[Contributing To The Base Project](https://github.com/DashieDev/DoggyTalentsNext/wiki/Contributions-To-The-Base-Project)
+[Contributing To The Base Project](https://github.com/DashieDev/DoggyTalentsNext/wiki/Contributing-To-The-Base-Project)
 
 [Extending The Project](https://github.com/DashieDev/DoggyTalentsNext/wiki/Extending-The-Project)
