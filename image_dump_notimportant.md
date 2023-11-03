@@ -54,3 +54,4 @@ https://github.com/DashieDev/DoggyTalentsNext/wiki/Talents
 ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/64f78bc6-5891-47cc-916c-86b2a5284794)
 
 ![image](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/e383ef01-1c4f-4ae0-b894-7cbc36f95b8d)
+![crafting-grid](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/9a330bcc-31fe-4b5f-8d25-83b1579be8a3)
