@@ -1,7 +1,9 @@
 
 ![DiscordBanner](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/0c2b22c7-e136-42ca-9218-97e939a4190b)
 
-![Banner1 18 0](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/c989883f-aefd-4bfb-9df1-7ae856d7059e)
+![Banner1 18 0](https://github.com/DashieD
+![demonstrate_gif](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/54930a78-809b-4f2c-ae38-3b8e9f5ca3d6)
+ev/DoggyTalentsNext/assets/122363761/c989883f-aefd-4bfb-9df1-7ae856d7059e)
 
 ![all_orb](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/011f4dc9-147f-467a-b480-ce16ecfb59bd)
 ![Banner1 16hiraadd](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/8da709e4-e1fc-4bb2-a3f8-838eb213b3f3)
