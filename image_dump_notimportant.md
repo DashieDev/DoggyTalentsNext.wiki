@@ -1,4 +1,6 @@
 
+![background_dtn_17](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/7cd74c07-595c-4669-a215-97cbf41281cd)
+
 ![Banner1 18 12](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/d7a91f33-c8d6-426a-b13e-69c079c8d44d)
 
 ![DiscordBanner](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/0c2b22c7-e136-42ca-9218-97e939a4190b)
