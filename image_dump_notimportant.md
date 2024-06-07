@@ -1,4 +1,6 @@
 
+![circle_of_cuteness](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/31002f8d-bdef-4e34-87e0-a272e9f11644)
+
 ![ranga](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/f5145b36-7f04-45c6-9e65-60396a03230a)
 
 ![background_dtn_17](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/7cd74c07-595c-4669-a215-97cbf41281cd)
