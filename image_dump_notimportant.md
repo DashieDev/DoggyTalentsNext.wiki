@@ -1,4 +1,6 @@
 
+![packthumb400x400](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/88cce0b3-0e57-4fa3-aa98-b125d98be858)
+
 ![DTN logo new](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/831af77a-1e00-4471-9655-d652c81b92ff)
 
 ![circle_of_cuteness](https://github.com/DashieDev/DoggyTalentsNext/assets/122363761/31002f8d-bdef-4e34-87e0-a272e9f11644)
